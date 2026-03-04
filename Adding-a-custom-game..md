@@ -79,7 +79,7 @@ There are a few options we can use to do this, They can be combined but always h
 
 Comma separated folder names. Our example above can be solved by simply adding Data into this box. If the top level folder of an installed mod is Data, it will be removed and added to the target location correctly. 
 
-We can also add more than 1 folder, For example we could set it to BepInEx,Plugins and now if a mod ships Bepinex/plugins/<content> . Both the bepinex and plugins folders will be removed and only the content will be shown in the manager. If the mod ships as plugins/<content> it would also work. This way we add all the content to the plugins folder and not have to worry about how the author has packed their mod
+We can also add more than 1 folder, For example we could set it to BepInEx,Plugins and now if a mod ships Bepinex/plugins/content . Both the bepinex and plugins folders will be removed and only the content will be shown in the manager. If the mod ships as plugins/content it would also work. This way we add all the content to the plugins folder and not have to worry about how the author has packed their mod
 
 ### Conflict Ignore Filenames
 
@@ -91,15 +91,15 @@ Some games will have common top level folder names. An example of this is Cyberp
 
 ### Auto strip until required
 
-This only applies if something is set in Required Top Level folders. The installer will keep removing top level folders until it finds one that matches. In our cyberpunk example if a mod author for some reason shipped their mod as <author name> / <mod name> / red4ext / <content> then this settings would remove <author name> / <mod name> from the mod just leaving red4ext / <content> 
+This only applies if something is set in Required Top Level folders. The installer will keep removing top level folders until it finds one that matches. In our cyberpunk example if a mod author for some reason shipped their mod as (author name) / (mod name) / red4ext / (content) then this settings would remove (author name) / (mod name) from the mod just leaving red4ext / (content)
 
 ### Strip prefixes (post install)
 
-Strip prefixes is applied before Auto strip until required. We sometimes need to apply Strip prefixes after instead. For example Resident Evil Requiem has reframework as its Required Top Level folders but we dont need reframework in the file path. So setting it to reframework would remove it. We cant add reframework to the first Strip prefixes property because some mods ship as <mod name> / reframework so it wouldn't work. This method solves that issue by making sure reframework is the top level folder and them removing it so we are just left with the content
+Strip prefixes is applied before Auto strip until required. We sometimes need to apply Strip prefixes after instead. For example Resident Evil Requiem has reframework as its Required Top Level folders but we dont need reframework in the file path. So setting it to reframework would remove it. We cant add reframework to the first Strip prefixes property because some mods ship as (mod name) / reframework so it wouldn't work. This method solves that issue by making sure reframework is the top level folder and them removing it so we are just left with the content
 
 ### Prepend Prefixes
 
-The opposite of strip prefixes, this is rarely needed but whatever is set here will be added to the filepath. If we enter Plugins into this box our output would become plugins / <content> . If we entered BepInEx/plugins our output would become BepInEx / Plugins / <content>.
+The opposite of strip prefixes, this is rarely needed but whatever is set here will be added to the filepath. If we enter Plugins into this box our output would become plugins / (content) . If we entered BepInEx/plugins our output would become BepInEx / Plugins / (content).
 
 ### Heroic App Names
 
@@ -171,7 +171,7 @@ Deploy method **Standard** - Mod again just go into 1 folder
 
 Mod Sub Folder - **reframework** - The folder mods go into
 
-Required Top Level folders - **reframework** - Some mods ship as <modname> / reframework , this removes <modname> from the filepath
+Required Top Level folders - **reframework** - Some mods ship as (modname) / reframework , this removes (modname) from the filepath
 
 Auto strip until required - **Enabled**
 
