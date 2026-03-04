@@ -161,6 +161,28 @@ Thats it for this game, In the event a mod author does not ship their mod with o
 
 ---
 
+## Example 4
+
+**Resident Evil Requiem** - Also officially supported but a little different to other examples
+
+Exe name - **re9.exe**
+
+Deploy method **Standard** - Mod again just go into 1 folder
+
+Mod Sub Folder - **reframework** - The folder mods go into
+
+Required Top Level folders - **reframework** - Some mods ship as <modname> / reframework , this removes <modname> from the filepath
+
+Auto strip until required - **Enabled**
+
+Strip prefixes (post install) - **reframework** - Since we have set reframework as the mod sub folder, we dont need this as a prefix so this removes it if it is present.
+
+Conflict Ignore Filenames - **modinfo.ini,readme.txt** - Most mods ship with these which will cause every mod to show conflicts. This makes the manager ignore them 
+
+Wine DLL Overrides **dinput8=native,builtin** - reframework requires this dll override
+
+---
+
 ## Output
 
 The output of a custom added game is in the home/user/.config/AmethystModManager/Customgames folder in json format. You can share this with anyone and all they need to do is place this in that folder.
