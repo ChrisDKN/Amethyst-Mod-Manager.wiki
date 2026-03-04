@@ -165,6 +165,13 @@ Thats it for this game, In the event a mod author does not ship their mod with o
 
 The output of a custom added game is in the home/user/.config/AmethystModManager/Customgames folder in json format. You can share this with anyone and all they need to do is place this in that folder.
 
+---
+
+## Limitations
+
+Some games require custom scrpting to handle their deploy logic. Baldurs gate 3 for example needs an entire util to handle modsettings.lsx. We wouldn't be able to add this sort of game as a custom game and it would need it own unqiue handler.
+Games like The sims 4 and also Baldurs gate 3 where mods are added somewhere in the prefix also currently wont work, as we can't define that just yet although it is rare for a games mods to be installed this way. This might change in future.
+
 
 
 
