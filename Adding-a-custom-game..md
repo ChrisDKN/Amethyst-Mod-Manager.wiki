@@ -91,15 +91,15 @@ Some games will have common top level folder names. An example of this is Cyberp
 
 ### Auto strip until required
 
-This only applies if something is set in Required Top Level folders. The installer will keep removing top level folders until it finds one that matches. In our cyberpunk example if a mod author for some reason shipped their mod as (author name) / (mod name) / red4ext / (content) then this settings would remove (author name) / (mod name) from the mod just leaving red4ext / (content)
+This only applies if something is set in Required Top Level folders. The installer will keep removing top level folders until it finds one that matches. In our cyberpunk example if a mod author for some reason shipped their mod as `<author name>/<mod name>/red4ext/<content>` then this setting would remove `<author name>/<mod name>` from the mod, just leaving `red4ext/<content>`
 
 ### Strip prefixes (post install)
 
-Strip prefixes is applied before Auto strip until required. We sometimes need to apply Strip prefixes after instead. For example Resident Evil Requiem has reframework as its Required Top Level folders but we dont need reframework in the file path. So setting it to reframework would remove it. We cant add reframework to the first Strip prefixes property because some mods ship as (mod name) / reframework so it wouldn't work. This method solves that issue by making sure reframework is the top level folder and them removing it so we are just left with the content
+Strip prefixes is applied before Auto strip until required. We sometimes need to apply Strip prefixes after instead. For example Resident Evil Requiem has reframework as its Required Top Level folders but we dont need reframework in the file path. So setting it to reframework would remove it. We cant add reframework to the first Strip prefixes property because some mods ship as `<mod name>/reframework` so it wouldn't work. This method solves that issue by making sure reframework is the top level folder and them removing it so we are just left with the content
 
 ### Prepend Prefixes
 
-The opposite of strip prefixes, this is rarely needed but whatever is set here will be added to the filepath. If we enter Plugins into this box our output would become plugins / (content) . If we entered BepInEx/plugins our output would become BepInEx / Plugins / (content).
+The opposite of strip prefixes, this is rarely needed but whatever is set here will be added to the filepath. If we enter Plugins into this box our output would become `plugins/<content>`. If we entered BepInEx/plugins our output would become `BepInEx/Plugins/<content>`.
 
 ### Heroic App Names
 
@@ -171,7 +171,7 @@ Deploy method **Standard** - Mod again just go into 1 folder
 
 Mod Sub Folder - **reframework** - The folder mods go into
 
-Required Top Level folders - **reframework** - Some mods ship as (modname) / reframework , this removes (modname) from the filepath
+Required Top Level folders - **reframework** - Some mods ship as `<modname>/reframework`, this removes `<modname>` from the filepath
 
 Auto strip until required - **Enabled**
 
@@ -193,8 +193,3 @@ The output of a custom added game is in the home/user/.config/AmethystModManager
 
 Some games require custom scrpting to handle their deploy logic. Baldurs gate 3 for example needs an entire util to handle modsettings.lsx. We wouldn't be able to add this sort of game as a custom game and it would need it own unqiue handler.
 Games like The sims 4 and also Baldurs gate 3 where mods are added somewhere in the prefix also currently wont work, as we can't define that just yet although it is rare for a games mods to be installed this way. This might change in future.
-
-
-
-
-
