@@ -20,6 +20,8 @@ I'm currently testing the ability to add collections straight into the manager f
 
 - The modlist is sorted by the authors intended load order automatically, I still need to verify this is working correctly
 
+- Some collection authors provide pre configured FOMOD options, these are applied automatically. Some mods still need Fomod options to be applied manually
+
 - **This feature will not be released until the application is registered with nexus and SSO works** . There's also additonal testing needed to make sure it's working and complies with the api acceptable use policy.
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/4390821d-9761-4313-a5fa-7db83868024f" />
