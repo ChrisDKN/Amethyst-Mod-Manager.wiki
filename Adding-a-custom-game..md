@@ -89,9 +89,17 @@ This tells the manager to ignore certain files for that game when it comes to co
 
 Some games will have common top level folder names. An example of this is Cyberpunk where mods will more often than not, ship with one of the top level folders being one of "bin", "r6", "archive", "red4ext","engine". This tells the manager if the top level folder of the mod being installed is not one of these that something is wrong and needs to be fixed.
 
+### Required File types
+
+If a mod ships with something like `<author name>/<mod name>/reallycoolmod.esp` we can set this box to .esp and the same check as required top level folders will occur, These 2 properties can be used together. If required top level folders is set as well as this property and required top level folders fails, it will then check this property instead. Or this property can be used on its own.
+
 ### Auto strip until required
 
 This only applies if something is set in Required Top Level folders. The installer will keep removing top level folders until it finds one that matches. In our cyberpunk example if a mod author for some reason shipped their mod as `<author name>/<mod name>/red4ext/<content>` then this setting would remove `<author name>/<mod name>` from the mod, just leaving `red4ext/<content>`
+
+### Install as-is if no match
+
+If Required top level folders and required file types fails, Normally we get a window to fix the issue. Enabling this prevents that and will install the mod as is without removing any folders.
 
 ### Strip prefixes (post install)
 
