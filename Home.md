@@ -16,7 +16,7 @@ I'm currently testing the ability to add collections straight into the manager f
 
 - Currently some collections don't work, this can be due to missing mods on the collection or maybe the downloaded mods have weird quirks that don't work with our routing rules. Some collections might need some manual tlc to get them to work. But from my testing a good amount of them do work.
 
-- Each downloaded mod and install uses 1 api rate limit call total, I have made sure large collections don't use blow through your rate limit.
+- Each downloaded mod and install uses 1 api rate limit call total, I have made sure large collections don't blow through your rate limit.
 
 - The modlist is sorted by the authors intended load order automatically, I still need to verify this is working correctly
 
