@@ -26,3 +26,8 @@ I'm currently testing the ability to add collections straight into the manager f
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/4390821d-9761-4313-a5fa-7db83868024f" />
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/cbc7d4c3-ae21-45c7-897e-a33b25621c77" />
+
+## Flatpak / AUR package
+
+It's my intention to release the manager as a flatpak and AUR package at some point, I first want the application to be more stable and rid of any major issues before I do so. 
+I have already done some of the work to make a flatpak and aur release possible. What I don't want to do is have to update the application in multiple places especially when there still may be issues, When everything is working and polished I will work on the flatpak and aur release.
