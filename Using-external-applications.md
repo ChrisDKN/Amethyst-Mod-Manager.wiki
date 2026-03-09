@@ -10,6 +10,8 @@ The manager helps by automatically running these applications with the arguments
 
 We are going to use SSEedit as the example in this guide, But all applications are done the same, with a couple exceptions.
 
+**A quick note about xedit applications, From my testing they only seem to work if the game files are symlinked and not hardlinked. Editing a hardlinked plugin will not make any changes to it once saved. You will have to deploy with symlinks if you want to edit plugins with xedit, Then once saved, Press restore and the edited plugin will be moved to overwrite. The -o: output argument doesn't seem to do anything for these applications**
+
 - First we download the application and extract it
 - In the top right of the manager click the folder icon near the run exe/play button. This will open up the location of where we put our applications
 - Add the extracted folder to this applications folder. The run exe dropdown scans this folder Recursively for the exe so the folder structure doesn't matter, I would put each application in it's own folder to keep it tidy
