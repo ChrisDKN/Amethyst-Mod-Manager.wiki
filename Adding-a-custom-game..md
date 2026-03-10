@@ -117,6 +117,10 @@ This is like steam app id but for the heroic launcher, Theres no easy way to fin
 
 This will almost always never needs to be disabled (Mewgenics is the only case where this needs to be disabled). When we hit deploy on the manager it will run restore first to clean the game folder before it applys the new mod list. This disables that feature.
 
+### Normalize folder case
+
+By default folder names are normalized across mods. If a mod provides a SKSE folder and another provides a skse folder, they wouldn't be merged and they would end up in the data folder as 2 different folders which will not work when loading the game. The manager solves this by making all folder names with case mis-matches the same. This setting disables this feature. You will probably never need to use this however Stardew valley requires it as this game is linux native and mods expect the folder names to be the same as what the author set them to.
+
 ### Wine DLL Overrides
 
 You can set wine dll overrides here for a game that might need them. For example a BepInEx game will need the winhttp override. When we deploy this override is applied to the prefix
