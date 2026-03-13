@@ -2,32 +2,24 @@
 
 This is a work in progress wiki that will contain guides on how to use the manager and all use all of its functions
 
-# Coming soon™
+## FAQ
 
-I'm currently testing the ability to add collections straight into the manager from nexus. This is how it will work.
+### Why is there a Data_core folder when deploying?
 
-- This will only be available for Nexus premium users but depending on how well it works, I may make a manual method for free users
+- When deploying, this folder keeps all of the vanilla files/Files already present in the target location as a sort of backup to prevent user error. If we were to hard link all of the modded files into the Data directory without this then we would end up with a mix of non hard linked files and hard linked mod files. 
+- If someone were to manually delete their staging folder, the hard links in the Data folder would "collapse" and now every file in the data folder would not show up as a hard link. This would make removing the modded files tedious. This _core folder means in such event you can delete the data folder and rename Data_core back to Data and modded files will be removed and vanilla files restored.
 
-- The manager will download all the mods in size order largest to smallest. It downloads 3 at a time
+### How does it handle case sensitive file systems?
 
-- It then installs all of the mods smallest to largest using multiple threads.
+- On linux we are able to have 2 folders called SKSE and skse, This would cause problems if we launched the game with both these folders. The solution is trivial. Just rename every folder to have the same casing. The exception to this is Stardew valley (Linux build) which must preserve the casing the mod author set their mod to.
 
-- The mods get placed in a profile that has the same name as the collection, This profile is separate from all other profiles meaning none of your other modlists get affected. You can freely swap between collections and deploy the one you want. This is actually already a feature when creating a new profile, We had to add this to make collections work
+### How does it handle conflicts?
 
-- Currently some collections don't work, this can be due to missing mods on the collection or maybe the downloaded mods have weird quirks that don't work with our routing rules. Some collections might need some manual tlc to get them to work. But from my testing a good amount of them do work.
+- In simple terms. Start from the bottom of modlist.txt > add that mods files to a filemap > do the same with the next mod > if the same file and filepath has appeared previously then remove the previous entry > Do this with the rest of the mods.
 
-- Each downloaded mod and install uses 1 api rate limit call total, I have made sure large collections don't blow through your rate limit.
+### Hard link or symlink? What about a Mo2 style vfs?
 
-- The modlist is sorted by the authors intended load order automatically, I still need to verify this is working correctly
-
-- Some collection authors provide pre configured FOMOD options, these are applied automatically. Some mods still need Fomod options to be applied manually
-
-- **This feature will not be released until the application is registered with nexus and SSO works** . This is because you cannot use your personal api key to use this feature. There's also additonal testing needed to make sure it's working and complies with the api acceptable use policy.
-
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/4390821d-9761-4313-a5fa-7db83868024f" />
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/cbc7d4c3-ae21-45c7-897e-a33b25621c77" />
-
-## Flatpak / AUR package
-
-It's my intention to release the manager as a flatpak and AUR package at some point, I first want the application to be more stable and rid of any major issues before I do so. 
-I have already done some of the work to make a flatpak and aur release possible. What I don't want to do is have to update the application in multiple places especially when there still may be issues, When everything is working and polished I will work on the flatpak and aur release.
+- They all achieve the same goal but each comes with downsides
+- Hard links can be loaded fast and take up no space, However when the source file is removed the hard link is removed which can cause issues. The hard linked file must also be on the same drive as the source file. They also look like normal files and report as taking up space which can cause confusion
+- Symlinks can be created between drives and are distinguishable from normal files. Removing the source file stops the symlink from working but the symlinked file still shows as a symlink and can be easily removed. The downside of these are they much worse than hard links when playing with large modlists as they take longer to load. The manager allows you to freely swap between both methods and symlinks may be fine for smaller modlists.
+- Mo2 style vfs (FUSE and overlayfs): These have the benefit of not moving any files to the game directory. However Fuse is notoriously slow and overlayfs has a layer limit which would cause issues with large modlists. It also needs root access which would cause more trouble than it's worth.
