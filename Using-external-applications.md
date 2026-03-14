@@ -18,7 +18,7 @@ We are going to use SSEedit as the example in this guide, But all applications a
 - **Make sure the game is deployed, otherwise the application will not see the right files**
 - Run the one you want from the dropdown. It will be run using the same proton version and prefix that the game uses. The proton prefix will need to be set in the game's configuration but this should have been added automatically when you added the game.
 
-**A disclaimer about xEdit applications, When you make a change to a plugin and close xEdit. xEdit will delete the plugin from both the Data directory and the staging folder. This is normal. When you hit restore or deploy in the manager, the edited plugins will be moved back to where they came from and the backups will go to overwrite**
+**A disclaimer about xEdit applications, When you make a change to a plugin and close xEdit. xEdit will delete the plugin from both the Data directory and the staging folder. This is normal. When you hit restore or deploy in the manager, the edited plugins will be moved back to where they came from and the backups will go to overwrite. The -o: flag doesn't seem to do anything and will not move anything to the path set in this flag**
 
 ### Exceptions
 
