@@ -10,16 +10,15 @@ The manager helps by automatically running these applications with the arguments
 
 We are going to use SSEedit as the example in this guide, But all applications are done the same, with a couple exceptions.
 
-**A quick note about xedit applications, From my testing they only seem to work if the game files are symlinked and not hardlinked. Editing a hardlinked plugin will not make any changes to it once saved. You will have to deploy with symlinks if you want to edit plugins with xedit, Then once saved, Press restore and the edited plugin will be moved to overwrite. The -o: output argument doesn't seem to do anything for these applications**
-
 - First we download the application and extract it
 - In the top right of the manager click the folder icon near the run exe/play button. This will open up the location of where we put our applications
 - Add the extracted folder to this applications folder. The run exe dropdown scans this folder Recursively for the exe so the folder structure doesn't matter, I would put each application in it's own folder to keep it tidy
 - Press the refresh button next to the folder icon
-- The exe for the application will show up on the dropdown
-- For SSEedit we can set where we want the output to be by clicking the cog next to the refresh button, You'll see the -d flag is automatiicaly set as well as the -o flag, We can choose which mod/folder we want SSEedit's output to go to. For SSEedit you'd usually just pick overwrite but for Pandora you might want to put it's output in an empty mod folder instead of overwrite. You can also add additional arguments here if you need to.
+- The exe for the application will show up on the dropdown.
 - **Make sure the game is deployed, otherwise the application will not see the right files**
 - Run the one you want from the dropdown. It will be run using the same proton version and prefix that the game uses. The proton prefix will need to be set in the game's configuration but this should have been added automatically when you added the game.
+
+**A disclaimer about xEdit applications, When you make a change to a plugin and close xEdit. xEdit will delete the plugin from both the Data directory and the staging folder. This is normal. When you hit restore or deploy in the manager, the edited plugins will be moved back to where they came from and the backups will go to overwrite**
 
 ### Exceptions
 
