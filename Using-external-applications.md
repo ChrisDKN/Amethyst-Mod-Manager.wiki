@@ -6,49 +6,65 @@ The problem with these applications on linux is, while they do work, they expect
 
 The manager helps by automatically running these applications with the arguments the applications need to find the installed game or by modifying the applications config to add the install path so we don't have to add it manually.
 
-### Adding an application 
+### xEdit (SSEedit, Fo4edit etc)
 
-We are going to use SSEedit as the example in this guide, But all applications are done the same, with a couple exceptions.
+- Download the application and place it into the applications folder in the staging directory, Click the folder icon in the run exe section to quickly open this
+- We are going to need change our windows version to xp in the winecfg. Without this certain xEdit features may not work such as dragging and dropping records when patching conflicts.
+- To do this click the proton button > run winecfg > change from windows 10 to windows xp **Remember to change this back once you are done with xEdit**
+<img width="274" height="47" alt="image" src="https://github.com/user-attachments/assets/e28554b0-7886-431a-8462-95671fd26a3b" />
+<img width="357" height="41" alt="image" src="https://github.com/user-attachments/assets/7b5ae44c-2c4a-4131-8b01-fb79c04a6ec4" />
 
-- First we download the application and extract it
-- In the top right of the manager click the folder icon near the run exe/play button. This will open up the location of where we put our applications
-- Add the extracted folder to this applications folder. The run exe dropdown scans this folder Recursively for the exe so the folder structure doesn't matter, I would put each application in it's own folder to keep it tidy
-- Press the refresh button next to the folder icon
-- The exe for the application will show up on the dropdown.
-- **Make sure the game is deployed, otherwise the application will not see the right files**
-- Run the one you want from the dropdown. It will be run using the same proton version and prefix that the game uses. The proton prefix will need to be set in the game's configuration but this should have been added automatically when you added the game.
+- Make sure your modlist is deployed or xEdit will not see the files in the data directory
+- Run the program via the dropdown, Refresh first if it is not there
+<img width="339" height="45" alt="image" src="https://github.com/user-attachments/assets/863103b2-fbf1-4770-9bc5-67a84fb2356a" />
 
-**A disclaimer about xEdit applications, When you make a change to a plugin and close xEdit. xEdit will delete the plugin from both the Data directory and the staging folder. This is normal. When you hit restore or deploy in the manager, the edited plugins will be moved back to where they came from and the backups will go to overwrite. The -o: flag doesn't seem to do anything and will not move anything to the path set in this flag**
+- It should use our data directory as the command line argument -d: is set automatically when we launch the application
+- Use xEdit as you normally would and remember to save when finished
+- Press restore on the manager, Any edited plugins or newly created plugins will be returned to the staging directory
+- Change windows version back to windows 10 in winecfg if you changed this earlier
 
-### Exceptions
+### Pandora Behaviour Engine
 
-- Pandora works like it does in Mod Organiser 2, We don't add it to the applications folder, instead you add it as a mod. This will also make it show up on the exe dropdown list.
-- Bodyslide and outfit studio is also added as a mod, Just make sure the game is deployed or it wont show up in the dropdown.
+- Install Pandora as a mod like you would in Mo2
+- Deploy your modlist
+- Refresh the exe list in the run exe section
+- Find pandora behaviour engine in the dropdown
+- Run it, It will be pointed to the data directory and the output will be added as a mod called Pandora
 
-### Windows Requirements
+### PGpatcher
 
-Some applications require things like .net or vcredist to be installed. Since the prefix does not come with these we need to manually install them. The manager can also make this process easier. I'll use .net8 desktop runtime as an example but the others are the same
+- This has a couple of requirements before we can use it
+- First you will need protontricks installed
+- Press the proton button and press install d3dcompiler_47.
+- Download .net8 Desktop runtime (x64) from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.25-windows-x64-installer)
+- Press the proton button and press run exe in this prefix
+- Select the .net8 desktop runrime that you downlaoded
+- Go through the setup process
+- Now download pgpatcher and add it to the applications folder in the staging directory
+- Refresh the exe list and run pgpatcher.exe
+- The data directory and output folder should be automatically generated, Make sure None is selected for conflict resolution.
+- Use the program as you normally would, the output gets added as a mod called pgpatcher
 
-- Download the x64 version of the desktop runtime.
-- In the manager press the Proton button at the top.
-- select Run exe in this prefix
-- Find and select the downloaded Runtime
-- An installer should pop up after a few seconds. Navigate through it and install it.
-- The runtime is now installed on the prefix and any application that needs it should now work.
+### Bodyslide and Outfit studio
 
-Some applications, like pgpatcher require d3dcompiler47. You'll need protontricks to install this. When you press the Proton button at the top there is a run Protontricks button. Protontricks can take 10-20 seconds to show up.
+- This method is similar to pandora.
+- Install it as a mod
+- Deploy your modlist, It wont show in the exe dropdown otherwise since it has to run from the data.
+- Refresh the exe list and run the program you want.
+- The output will be generated in the Data directory. Press restore to move it back to the overwrite folder in staging
 
-When it does select, Select the default wineprefix > Install a windows dll or component > Check the one you want and press ok, This will install the selected component into the games prefix. The .net components can also be done this way but I've found the method above to be more reliable.
+### Vramr , BendR and Parallaxr 
 
-### Vramr, BENDr and ParallaxR
+- Download an extract to the applcations folder in the staging area
+- Deploy your modlist
+- refresh the exe list
+- Select either the .bat file or vramr.exe (vramr no longer uses a .bat file but the other 2 do)
+- Run the application (The .bat and .exe don't actually run, this just triggers our wrapper script)
+- The logging for these applications is streamed to Amethysts log so you can see progress
+- The output will be added as a mod
 
-- These applications replace the bat files normally used to run these on windows with a python wrapper but they work the same
-- Add the application to the applications folder as normal
-- In the run exe dropdown select and run the .bat file for the application
-- The manager intercepts this and runs the python wrapper instead. **Do not close the manager while these run**, you'll have to start again if you do.
-- The original windows versions come with an anti sleep script that stops the system from turning off while they run, This does not work with these wrappers so you'll have to make sure your system doesn't automatically turn off while these run.
-- **Disclaimer:** These applications/wrappers are experimental. These may not work for you or the output may not come out as intended. It's not up to the devs of these applications to fix this as they work fine on Windows
-- These applications can also be very slow through proton compared to windows, There is nothing I can do about that.
+**Disclaimer: Since these applications still run under proton they can be fairly slow**
+***
 
 ### Suggestions
 
