@@ -38,7 +38,7 @@ The manager helps by automatically running these applications with the arguments
 - Press the proton button and press install d3dcompiler_47.
 - Download .net8 Desktop runtime (x64) from [Here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.25-windows-x64-installer)
 - Press the proton button and press run exe in this prefix
-- Select the .net8 desktop runrime that you downlaoded
+- Select the .net8 desktop runtime that you downlaoded
 - Go through the setup process
 - Now download pgpatcher and add it to the applications folder in the staging directory
 - Refresh the exe list and run pgpatcher.exe
