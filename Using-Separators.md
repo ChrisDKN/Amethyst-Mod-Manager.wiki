@@ -34,6 +34,12 @@ Separators have a special feature that allows us to configure an alternate locat
 - This allows me to have multiple ini files that I can quickly change between. Or I can use this to make another profile use different Ini files
 - To do this I simply, Right click > Create empty mod > Place my ini files in this folder > enable the mod and move it below the separator.
 
+## Generate separators automatically
+
+- You can press the generate separators button at the bottom of the modlist window. This will create separators based on the mods category
+- Disabled mods and mods with conflicts will be ignored so that they are not moved around and break the load order. Mods that are already in separators will also be ignored.
+- You can get the category for each mod by logging into next (Nexus button > settings) and pressing check updates. This will retrieve the category for each mod. The category should also appear when installing a mod while logged into Nexus
+
 
 
 
