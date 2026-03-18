@@ -66,6 +66,29 @@ The manager helps by automatically running these applications with the arguments
 **Disclaimer: Since these applications still run under proton they can be fairly slow**
 ***
 
+### DynDoLod and TexGen
+
+I won't get into the specfics on how to use Dyndolod and its settings but I'll explain how to run it from the manager. Dyndolod is very error prone so if you get any errors there's a high chance it's not something to do with the manager.
+
+> Requires dotnet6 desktop runtime installed into the prefix. [Download](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.36-windows-x64-installer). Install by pressing proton on the top bar > Run exe in this prefix. Also run the vcredist installer if you haven't already
+
+- Download and place the main Dyndolod application folder in the applications folder.
+- Install The DLL and Dyndolod resources as a mod, Enable them
+- Right click and create 2 empty mods, 1 called texgen and another called dyndolod
+- **Deploy your modlist**
+- In the run exe dropdown select texgen.exe
+- Click the config button next to this dropdown
+- Change the output from overwrite to texgen, Click save
+- Run texgen and go through the setup process. Select SSE at the start (We don't automatically apply this argument)
+- The output will be added to the textgen mod we created earlier, or overwrite if you did not change this
+- If the output is zipped, extract the zip to the texgen folder. This contains the Billboards dyndolod needs
+- **Deploy your modlist again so the texgen output is sent to the Data directory of the game**
+- In the run exe dropdown select Dyndolodx64.exe
+- Click the configure button again. Set the output to the empty Dyndolod mod we made earlier
+- Run Dyndolod and go through the setup process, Select SSE at the start.
+- If you get any errors at the start, It may be dotnet6 or vcredist is not installed into the prefix or you didn't deploy after adding the texgen output.
+
+
 ### Suggestions
 
 - If you want support for a thrid party application where you think the manager could help, Add it as a Suggested Feature.
