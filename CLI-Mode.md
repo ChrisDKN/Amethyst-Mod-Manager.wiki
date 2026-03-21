@@ -12,7 +12,7 @@ To do this we'd use the following command in a terminal
 
 `<game>` Can also be the steam app id eg. 489830
 
-`<profile>` is the name of the profile you want to deploy. It was always restore any previously deployed profile. This Is also case sensitive.
+`<profile>` is the name of the profile you want to deploy. It will always restore any previously deployed profile. This Is also case sensitive.
 
 So to launch Skyrim Se with the default profile we'd do `/path/to/AmethystModManager.AppImage deploy 489830 default`
 
