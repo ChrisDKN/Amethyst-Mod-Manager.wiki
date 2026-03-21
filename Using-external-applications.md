@@ -8,6 +8,8 @@ The manager helps by automatically running these applications with the arguments
 
 ### xEdit (SSEedit, Fo4edit etc)
 
+xEdit has an annoying quirk where it will delete the original plugin you edited when saving before it replaces it with the new one, This breaks the hardlink/symlink of the plugin. The manager solves this by "detecting" if a plugin has been edited and when restoring it will move it back to the correct location within the staging directory. 
+
 - Download the application and place it into the applications folder in the staging directory, Click the folder icon in the run exe section to quickly open this
 - We are going to need change our windows version to xp in the winecfg. Without this certain xEdit features may not work such as dragging and dropping records when patching conflicts.
 - To do this click the proton button > run winecfg > change from windows 10 to windows xp **Remember to change this back once you are done with xEdit**
