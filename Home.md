@@ -18,6 +18,10 @@ This is a work in progress wiki that will contain guides on how to use the manag
 
 - In simple terms. Start from the bottom of modlist.txt > add that mods files to a filemap > do the same with the next mod > if the same file and filepath has appeared previously then remove the previous entry > Do this with the rest of the mods.
 
+### How do I launch script extender from the application?
+
+- You don't need to. For bethesda games, the original launcher is backed up and the script extender gets renamed to whatever the launcher was. Which means you can just run the game with the normal launcher via the mod manager or on steam to launch the game via script extender. This is useful for steam deck gaming mode as it means you don't have to set up script extender as a non steam game or use any command line arguments to launch script extender in gaming mode. The exception to this is Oblivion Remastered, This game throws an error if you rename the original launcher.
+
 ### Hard link or symlink? What about a Mo2 style vfs?
 
 - They all achieve the same goal but each comes with downsides
