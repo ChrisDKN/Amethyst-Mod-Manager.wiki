@@ -18,6 +18,12 @@ This is a work in progress wiki that will contain guides on how to use the manag
 
 - In simple terms. Start from the bottom of modlist.txt > add that mods files to a filemap > do the same with the next mod > if the same file and filepath has appeared previously then remove the previous entry > Do this with the rest of the mods.
 
+### What games will I not add?
+
+- Any game that already has a competent native linux mod manager, For example Elden Ring has Me3 manager which has an appimage. Elden ring has a fairly complex modding system and authors package their mods around this manager anyways. I'm not trying to reinvent the wheel here.
+- Older games / Games with low mod counts. Unless people specifically request it, there's no point putting in the work for a game that only has a few mods available or one that no one is really playing. If it can quickly be added with the define custom game handler, then sure I'll add it.
+- Games that I personally cannot get to work. I test every game I add. Some other mod manager authors will just say "Hey claude add this game kthanks" without any understanding of how the game is modded and then expect end users to file bug reports they can then feed to their AI
+
 ### How do I launch script extender from the application?
 
 - You don't need to. For bethesda games, the original launcher is backed up and the script extender gets renamed to whatever the launcher was. Which means you can just run the game with the normal launcher via the mod manager or on steam to launch the game via script extender. This is useful for steam deck gaming mode as it means you don't have to set up script extender as a non steam game or use any command line arguments to launch script extender in gaming mode. The exception to this is Oblivion Remastered, This game throws an error if you rename the original launcher.
