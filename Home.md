@@ -26,7 +26,7 @@ Some mods like compass navigation overhaul also require specfic folder casing. S
 
 - Any game that already has a competent native linux mod manager, For example Elden Ring has Me3 manager which has an appimage. Elden ring has a fairly complex modding system and authors package their mods around this manager anyways. I'm not trying to reinvent the wheel here.
 - Older games / Games with low mod counts. Unless people specifically request it, there's no point putting in the work for a game that only has a few mods available or one that no one is really playing. If it can quickly be added with the define custom game handler, then sure I'll add it.
-- Games that I personally cannot get to work. I test every game I add. Some other mod manager authors will just say "Hey claude add this game kthanks" without any understanding of how the game is modded and then expect end users to file bug reports they can then feed to their AI
+- Games that I personally cannot get to work. I test every game I add. I'm usually not satisfied until it works and won't add a game unless im sure it does
 
 ### How do I launch script extender from the application?
 
