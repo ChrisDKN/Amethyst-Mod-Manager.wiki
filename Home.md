@@ -14,6 +14,10 @@ This is a work in progress wiki that will contain guides on how to use the manag
 
 - On linux we are able to have 2 folders called SKSE and skse, This would cause problems if we launched the game with both these folders. The solution is trivial. Just rename every folder to have the same casing. The exception to this is Stardew valley (Linux build) which must preserve the casing the mod author set their mod to.
 
+For games like cyberpunk which already has a lot of the folders mods go into, the destination casing is kept.
+
+Some mods like compass navigation overhaul also require specfic folder casing. Some special stuff happens to make sure these mods work. But if any don't, report it as an issue as a special exception may have to be hard coded for that mod
+
 ### How does it handle conflicts?
 
 - In simple terms. Start from the bottom of modlist.txt > add that mods files to a filemap > do the same with the next mod > if the same file and filepath has appeared previously then remove the previous entry > Do this with the rest of the mods.
