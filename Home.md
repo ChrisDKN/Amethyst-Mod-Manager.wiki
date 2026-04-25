@@ -39,4 +39,7 @@ Some mods like compass navigation overhaul also require specfic folder casing. S
 - They all achieve the same goal but each comes with downsides
 - Hard links can be loaded fast and take up no space, However when the source file is removed the hard link is removed which can cause issues. The hard linked file must also be on the same drive as the source file. They also look like normal files and report as taking up space which can cause confusion
 - Symlinks can be created between drives and are distinguishable from normal files. Removing the source file stops the symlink from working but the symlinked file still shows as a symlink and can be easily removed. The downside of these are they much worse than hard links when playing with large modlists as they take longer to load. The manager allows you to freely swap between both methods and symlinks may be fine for smaller modlists.
+
+> Some games/mods also do not play nicely with symlinks, Cyber engine tweaks is one example where it's files do not work if symlinked and must be hardlinked to work (or manually installed into the game folder)
+
 - Mo2 style vfs (FUSE and overlayfs): These have the benefit of not moving any files to the game directory. I have added both of these to a test build, Neither provided any real benefit over hardlink/symlink and caused more issues than it was worth.
