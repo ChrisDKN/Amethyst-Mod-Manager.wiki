@@ -51,3 +51,7 @@ Some mods like compass navigation overhaul also require specfic folder casing. S
 > Some games/mods also do not play nicely with symlinks, Cyber engine tweaks is one example where it's files do not work if symlinked and must be hardlinked to work (or manually installed into the game folder)
 
 - Mo2 style vfs (FUSE and overlayfs): These have the benefit of not moving any files to the game directory. I have added both of these to a test build, Neither provided any real benefit over hardlink/symlink and caused more issues than it was worth.
+
+### Add to Flathub pls
+
+If only it were that simple, After much consideration this wont be happening. A lot would need to be reworked to meet the requirements and I could really do without that headache
