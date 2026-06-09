@@ -42,6 +42,10 @@ Some mods like compass navigation overhaul also require specfic folder casing. S
 
 - You don't need to. For bethesda games, the original launcher is backed up and the script extender gets renamed to whatever the launcher was. Which means you can just run the game with the normal launcher via the mod manager or on steam to launch the game via script extender. This is useful for steam deck gaming mode as it means you don't have to set up script extender as a non steam game or use any command line arguments to launch script extender in gaming mode. The exception to this is Oblivion Remastered, This game throws an error if you rename the original launcher.
 
+### Running some wizard tools on Steam deck locks the cursor (eg. Pandora)
+
+- This happens because these tools use `proton run` to launch the application with the same prefix as the game. This means the application will use the same steam input profile that the game uses instead of the desktop profile, which likely doesn't have the trackpad configured to work as a mouse. Either configure the game to use the trackpad as a mouse in steam input or use the trackpad while holding the steam button.
+
 ### Hard link or symlink? What about a Mo2 style vfs?
 
 - They all achieve the same goal but each comes with downsides
