@@ -56,6 +56,10 @@ Some mods like compass navigation overhaul also require specfic folder casing. S
 
 - Mo2 style vfs (FUSE and overlayfs): These have the benefit of not moving any files to the game directory. I have added both of these to a test build, Neither provided any real benefit over hardlink/symlink and caused more issues than it was worth.
 
+### A mod won't work pls fix
+
+Unless it's the manager causing the mod to not work, I can't help with this, The issue section is not a Skyrim tech support page
+
 ### Add to Flathub pls
 
 If only it were that simple, After much consideration this wont be happening. A lot would need to be reworked to meet the requirements and I could really do without that headache
