@@ -8,6 +8,7 @@
 - CTRL + F - Set focus to the search bar
 - Enter/Return - Enabled/Disable selected mods
 - Middle mouse button - Open mod on nexus
+- Double click - Opens the mod on disk in the file browser
 - Alt + Up/Down Arrow - Move mod/plugin up/down
 - Delete - remove mod
 - Home/End - Move to top/bottom of modlist/plugins panel
