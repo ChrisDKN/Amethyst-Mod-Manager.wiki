@@ -2,6 +2,8 @@
 
 This is a work in progress wiki that will contain guides on how to use the manager and all use all of its functions
 
+**The user interface is currently undergoing a rework as shown here https://github.com/ChrisDKN/Amethyst-Mod-Manager/discussions/205 , Once this is complete this Wiki will also be reworked**
+
 ## FAQ
 
 ### Why is there a Data_core folder when deploying?
