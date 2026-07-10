@@ -92,7 +92,7 @@ There are some cases where Amethyst may be at fault but it can be hard to tell, 
 
 A collection may not work for the same reasons an individual mod may not work, just that it's harder to diagnose since the issue could be with any 1 mod,
 
-- Some users have reported for Skyrim collections that usually include Pandora output in their install may not work correctly (GTS may be one example). This may be due to subtle differences in how Amethsyst installs the mods compared to Vortex which the modlist was designed to be installed from. It's worth adding your own pandora output if you have any issues with animations
+**Make sure any listed off site mods are installed, these have to be done manually**
 
 ### Add to Flathub pls
 
