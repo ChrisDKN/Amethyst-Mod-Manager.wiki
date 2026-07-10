@@ -84,8 +84,9 @@ Some common symptoms of mods not working are:
 
 There are some cases where Amethyst may be at fault but it can be hard to tell, These are issues that should be reported if you find them
 
-- Incorrect folder casing. As shown above Amethyst has to normalise every folder name to prevent duplicate folder names causing issues. In some rare cases a mod may be coded in such a way that expects a specfic folder casing otherwise it won't work. One such example is Compass Navigaton overhaul for Skyrim, if the name of the folder "HUDMovieBaseInstance" is changed at all, that mod will crash.
+- Incorrect folder casing. As shown above Amethyst has to normalise every folder name to prevent duplicate folder names causing issues. In some rare cases a mod may be coded in such a way that expects a specfic folder casing otherwise it won't work. One such example is Compass Navigaton overhaul for Skyrim, if the name of the folder "HUDMovieBaseInstance" is changed at all, that mod will crash. These cases should be rare but if a mod works in isolation but not when part of a larger mod list, this is a possible cause
 - Files being sent to the wrong location. If mod files are being deployed to the wrong place, this should be reported
+
 
 ### A collection won't work
 
