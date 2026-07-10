@@ -34,6 +34,19 @@ Some mods like compass navigation overhaul also require specfic folder casing. S
 
 - The mods folders are not scanned directly, every mods file paths are added/removed to a cache when you add or remove a mod. Every time the filemap is rebuilt from enabling/disabling/moving a mod, it only references this cache instead of walking every folder in the staging area
 
+### How do collection installs work, how close is it to Vortex?
+
+- The manager downloads a collection's archive that contains bundled mods, ini files, diff patches and a manifest containing all of the infomation needed to download the mods
+- It then downloads every mod using the modid and fileid
+- If fomod options are provided in the manifest, they are automatically applied
+- Mods are installed with the logical filename set in the manifest
+- Any Fomods/bain mods that require manual selections are shown at the end of the install in the manifests phase order as some fomods require certain plugins to be installed and present for their selections to be selectable.
+- The manifests load order rules are applied to the manager's modlist.txt
+- Plugin load order rules are added to userlist.yaml so that loot sorts them into the intended order
+- Bundled mods are moved to the staging area, If ini files are included the profile is flagged to use them, diff patches are applied to mods.
+
+Is this the same as Vortex? Idk I don't use it
+
 ### What games will I not add?
 
 - Any game that already has a competent native linux mod manager, For example Elden Ring has Me3 manager which has an appimage. Elden ring has a fairly complex modding system and authors package their mods around this manager anyways. I'm not trying to reinvent the wheel here.
@@ -51,16 +64,34 @@ Some mods like compass navigation overhaul also require specfic folder casing. S
 ### Hard link or symlink? What about a Mo2 style vfs?
 
 - They all achieve the same goal but each comes with downsides
-- Hard links can be loaded fast and take up no space, However when the source file is removed the hard link is removed which can cause issues. The hard linked file must also be on the same drive as the source file. They also look like normal files and report as taking up space which can cause confusion
-- Symlinks can be created between drives and are distinguishable from normal files. Removing the source file stops the symlink from working but the symlinked file still shows as a symlink and can be easily removed. The downside of these are they much worse than hard links when playing with large modlists as they take longer to load. The manager allows you to freely swap between both methods and symlinks may be fine for smaller modlists.
+- Hard links can be better for large mod lists in terms of loading time but cannot cross drives. As in your staging folder and game folder must be on the same drive. Deploying a modlist with hardlinks and then manually removing the staging folder will also cause mods to be orphaned in the game directory
+- Symlinks can cross drives but may slow down loading times on larger mod lists. Orphaned symlinks are also trivial to remove if it ever happens
 
-> Some games/mods also do not play nicely with symlinks, Cyber engine tweaks is one example where it's files do not work if symlinked and must be hardlinked to work (or manually installed into the game folder)
+- A major downside of symlinks is that some games and/or mods don't work with them. Cyber engine tweaks and Subnautica 1 are two examples where they won't work if the mods are symlinked.
 
-- Mo2 style vfs (FUSE and overlayfs): These have the benefit of not moving any files to the game directory. I have added both of these to a test build, Neither provided any real benefit over hardlink/symlink and caused more issues than it was worth.
+- Mo2 style vfs (FUSE and overlayfs): These have the benefit of not moving any files to the game directory. The game must be run from within the manager and everything in the manager is designed with the assumption that we are using hardlinks or symlinks. The benefits of a vfs would not outweigh the downsides of symlinks and hardlinks. 
 
 ### A mod won't work pls fix
 
-Unless it's the manager causing the mod to not work, I can't help with this, The issue section is not a Skyrim tech support page
+Unless it's the manager causing the mod to not work, I can't help with this, The issue section is not a Skyrim tech support page.
+
+Some common symptoms of mods not working are:
+
+- Missing dependancies like mods that require other mods to work
+- Missing windows dependancies in the prefix like vcredist and d3dcompiler_47. Amethyst automates the instalation of these 2 already but some mods could require others.
+- Incompatible proton version. Some mods can be sensitive to differences in proton versions, It's sometimes worth trying other versions and seeing if other users have had similar issues
+- Simply not compatible with linux. A mod author who develops for Windows can't be expected to know about all of Linux's intricacies
+
+There are some cases where Amethyst may be at fault but it can be hard to tell, These are issues that should be reported if you find them
+
+- Incorrect folder casing. As shown above Amethyst has to normalise every folder name to prevent duplicate folder names causing issues. In some rare cases a mod may be coded in such a way that expects a specfic folder casing otherwise it won't work. One such example is Compass Navigaton overhaul for Skyrim, if the name of the folder "HUDMovieBaseInstance" is changed at all, that mod will crash.
+- Files being sent to the wrong location. If mod files are being deployed to the wrong place, this should be reported
+
+### A collection won't work
+
+A collection may not work for the same reasons an individual mod may not work, just that it's harder to diagnose since the issue could be with any 1 mod,
+
+- Some users have reported for Skyrim collections that usually include Pandora output in their install may not work correctly (GTS may be one example). This may be due to subtle differences in how Amethsyst installs the mods compared to Vortex which the modlist was designed to be installed from. It's worth adding your own pandora output if you have any issues with animations
 
 ### Add to Flathub pls
 
