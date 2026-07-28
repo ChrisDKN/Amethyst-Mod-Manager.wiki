@@ -28,6 +28,7 @@
 
 **Reference**
 - [Keybinds](9.1-Keybinds)
+- [Known Issues](9.2-Known-Issues)
 
 ---
 [GitHub](https://github.com/ChrisDKN/Amethyst-Mod-Manager) · [Nexus](https://www.nexusmods.com/site/mods/1714) · [Issues](https://github.com/ChrisDKN/Amethyst-Mod-Manager/issues)
