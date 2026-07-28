@@ -128,9 +128,3 @@
 ## Something wrong or missing?
 
 - Bugs and game requests: [open an issue](https://github.com/ChrisDKN/Amethyst-Mod-Manager/issues). Include as much detail as you can - for game requests, describe how modding works for that game.
-
-<!--
-  Page naming convention: pages are numbered so the sidebar sorts sensibly.
-  When adding a page, give it the next number in its section, then add it to the
-  Contents table above and to _Sidebar.md.
--->
