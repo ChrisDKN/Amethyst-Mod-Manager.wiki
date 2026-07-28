@@ -18,10 +18,6 @@
 
 ---
 
-<!-- FILL (optional): a screenshot of the main window, e.g.
-<p align="center"><img width="800" src="https://raw.githubusercontent.com/ChrisDKN/Amethyst-Mod-Manager/main/src/icons/ui.png" alt="Amethyst UI"></p>
--->
-
 ## New here? Start here
 
 1. **[Install Amethyst](2.-Installing)** - AppImage, Flatpak or AUR.
