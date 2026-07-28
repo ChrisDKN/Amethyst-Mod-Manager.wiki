@@ -74,6 +74,7 @@
 | Page | What's in it |
 |---|---|
 | [Keybinds](9.1-Keybinds) | Every keyboard shortcut. |
+| [Known Issues](9.2-Known Issues) | A list of issues or missing features that I'm aware of. |
 
 ---
 
