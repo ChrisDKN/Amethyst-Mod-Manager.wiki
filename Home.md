@@ -43,6 +43,7 @@
 | [3.01 Mod Files Tab](3.01-Mod-Files-Tab) | Disable files, change what counts as top level, preview images and text, pack/unpack BSA/BA2. |
 | [3.3 Updating a Mod](3.3-Updating-a-Mod) | Update checks, the version picker, and Quick Update. |
 | [3.4 Installing a collection](3.4-Installing-a-collection) | Nexus collections for premium and free users, updating, and recovering from a crash mid-install. |
+| [3.5 Mods not working](3.5-Mods-not-working) | Pointers on how to diagnose problematic mods |
 | [3.2 Profile Specific Saves](3.2-Profile-Specfic-Saves) | Keeping saves per profile - the Bethesda option and the custom path option. |
 
 ### Load order and conflicts
