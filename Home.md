@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="160" src="https://raw.githubusercontent.com/ChrisDKN/Amethyst-Mod-Manager/main/src/icons/Logo.png" alt="Amethyst logo">
+  <img width="160 alt="image" src="https://github.com/user-attachments/assets/796bf420-9d45-491d-85a4-a04fabb0c719" />
 </p>
 
 <h1 align="center">Amethyst Mod Manager Wiki</h1>
