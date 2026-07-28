@@ -9,6 +9,7 @@
 - [3.01 Mod Files Tab](3.01-Mod-Files-Tab)
 - [3.3 Updating a Mod](3.3-Updating-a-Mod)
 - [3.4 Installing a collection](3.4-Installing-a-collection)
+- [3.5 Mods not working](3.5-Mods-not-working)
 - [3.2 Profile Specific Saves](3.2-Profile-Specfic-Saves)
 
 **Load order and conflicts**
