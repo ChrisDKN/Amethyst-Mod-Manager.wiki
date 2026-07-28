@@ -32,48 +32,48 @@
 
 | Page | What's in it |
 |---|---|
-| [1. FAQ](1.-FAQ) | Why `Data_core` exists, hardlinks vs symlinks, folder casing, which games get added, "my mod won't work". |
-| [2. Installing](2.-Installing) | Installing, updating and uninstalling Amethyst itself, plus pre-release builds. |
+| [FAQ](1.-FAQ) | Why `Data_core` exists, hardlinks vs symlinks, folder casing, which games get added, "my mod won't work". |
+| [Installing](2.-Installing) | Installing, updating and uninstalling Amethyst itself, plus pre-release builds. |
 
 ### Managing mods
 
 | Page | What's in it |
 |---|---|
-| [3. Installing a mod](3.-Installing-a-mod) | The four ways to install a mod, and how to remove one. |
-| [3.01 Mod Files Tab](3.01-Mod-Files-Tab) | Disable files, change what counts as top level, preview images and text, pack/unpack BSA/BA2. |
-| [3.3 Updating a Mod](3.3-Updating-a-Mod) | Update checks, the version picker, and Quick Update. |
-| [3.4 Installing a collection](3.4-Installing-a-collection) | Nexus collections for premium and free users, updating, and recovering from a crash mid-install. |
-| [3.5 Mods not working](3.5-Mods-not-working) | Pointers on how to diagnose problematic mods |
-| [3.2 Profile Specific Saves](3.2-Profile-Specfic-Saves) | Keeping saves per profile - the Bethesda option and the custom path option. |
+| [Installing a mod](3.-Installing-a-mod) | The four ways to install a mod, and how to remove one. |
+| [Mod Files Tab](3.01-Mod-Files-Tab) | Disable files, change what counts as top level, preview images and text, pack/unpack BSA/BA2. |
+| [Updating a Mod](3.3-Updating-a-Mod) | Update checks, the version picker, and Quick Update. |
+| [Installing a collection](3.4-Installing-a-collection) | Nexus collections for premium and free users, updating, and recovering from a crash mid-install. |
+| [Mods not working](3.5-Mods-not-working) | Pointers on how to diagnose problematic mods |
+| [Profile Specific Saves](3.2-Profile-Specfic-Saves) | Keeping saves per profile - the Bethesda option and the custom path option. |
 
 ### Load order and conflicts
 
 | Page | What's in it |
 |---|---|
-| [3.1 Understanding Conflicts](3.1-Understanding-Conflicts) | Loose file vs BSA/BA2 conflicts, what each flag means, the Show Conflicts window. |
-| [4. Using Separators](4.-Using-Separators) | Grouping the modlist, separator locks, custom deployment paths. |
-| [4.1 Root folder building](4.1-Root-folder-building) | Getting files into the game's root folder instead of the mod folder. |
+| [Understanding Conflicts](3.1-Understanding-Conflicts) | Loose file vs BSA/BA2 conflicts, what each flag means, the Show Conflicts window. |
+| [Using Separators](4.-Using-Separators) | Grouping the modlist, separator locks, custom deployment paths. |
+| [Root folder building](4.1-Root-folder-building) | Getting files into the game's root folder instead of the mod folder. |
 
 ### Deploying and playing
 
 | Page | What's in it |
 |---|---|
-| [5. Deploy and Restore](5.-Deploy-and-Restore) | What deploy and restore actually do, best practices, runtime generated files, script extenders. |
-| [9. CLI Mode](9.-CLI-Mode) | Deploy and restore from a terminal or a Steam shortcut - handy for Gaming Mode. |
+| [Deploy and Restore](5.-Deploy-and-Restore) | What deploy and restore actually do, best practices, runtime generated files, script extenders. |
+| [CLI Mode](9.-CLI-Mode) | Deploy and restore from a terminal or a Steam shortcut - handy for Gaming Mode. |
 
 ### Tools and advanced
 
 | Page | What's in it |
 |---|---|
-| [6. Using external applications](6.-Using-external-applications) | The wizard menu: Pandora, BodySlide, PGPatcher, TTW and friends. |
-| [7. Adding a custom game](7.-Adding-a-custom-game.) | Every option in the custom game editor, with worked examples. |
-| [8. Exporting a profile](8.-Exporting-a-profile) | Export a profile as a file others can import, or as a short share code. |
+| [Using external applications](6.-Using-external-applications) | The wizard menu: Pandora, BodySlide, PGPatcher, TTW and friends. |
+| [Adding a custom game](7.-Adding-a-custom-game.) | Every option in the custom game editor, with worked examples. |
+| [Exporting a profile](8.-Exporting-a-profile) | Export a profile as a file others can import, or as a short share code. |
 
 ### Reference
 
 | Page | What's in it |
 |---|---|
-| [9.1 Keybinds](9.1-Keybinds) | Every keyboard shortcut. |
+| [Keybinds](9.1-Keybinds) | Every keyboard shortcut. |
 
 ---
 
