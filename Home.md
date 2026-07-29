@@ -133,7 +133,7 @@ Amethyst uses the [Meson](https://mesonbuild.com/) build system.
 
 **Runtime requirements** (install via your distro or pip): `PySide6`, `requests`, `py7zr`, `Pillow`, `lz4`, `zstandard`, `websocket-client`, `keyring`, `msgpack`, `bsdiff4`
 
-A native 7-Zip binary (`7zz`/`7z`) on your PATH is strongly recommended — extraction is much faster than the `py7zr` fallback.
+A native 7-Zip binary (`7zz`/`7z`) on your PATH is strongly recommended, extraction is much faster than the `py7zr` fallback.
 
 ```bash
 git clone https://github.com/ChrisDKN/Amethyst-Mod-Manager.git
@@ -148,7 +148,7 @@ For distro packagers: the usual `meson setup builddir --prefix=/usr` and `DESTDI
 
 ### Optional: LOOT plugin sorting
 
-Plugin sorting uses the [libloot](https://github.com/loot/libloot) Python module. The app runs fine without it — sorting is just disabled. To build it you need Rust (`cargo`) and a C toolchain:
+Plugin sorting uses the [libloot](https://github.com/loot/libloot) Python module. The app runs fine without itm sorting is just disabled. To build it you need Rust (`cargo`) and a C toolchain:
 
 ```bash
 git clone --branch 0.29.6 https://github.com/loot/libloot.git
