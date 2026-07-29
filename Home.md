@@ -74,6 +74,7 @@
 | Page | What's in it |
 |---|---|
 | [Keybinds](9.1-Keybinds) | Every keyboard shortcut. |
+| [Launch Options](9.3-Launch-options) | Env vars and command line arguments |
 | [Known Issues](9.2-Known-Issues) | A list of issues or missing features that I'm aware of. |
 
 ---
