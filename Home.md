@@ -125,6 +125,39 @@
 <tr><td>No Mans Sky</td><td></td><td></td><td></td></tr>
 </table>
 
+## Building from source
+
+Amethyst uses the [Meson](https://mesonbuild.com/) build system.
+
+**Build requirements:** `git`, `meson`, `ninja`, Python 3
+
+**Runtime requirements** (install via your distro or pip): `PySide6`, `requests`, `py7zr`, `Pillow`, `lz4`, `zstandard`, `websocket-client`, `keyring`, `msgpack`, `bsdiff4`
+
+A native 7-Zip binary (`7zz`/`7z`) on your PATH is strongly recommended — extraction is much faster than the `py7zr` fallback.
+
+```bash
+git clone https://github.com/ChrisDKN/Amethyst-Mod-Manager.git
+cd Amethyst-Mod-Manager
+meson setup builddir
+meson install -C builddir
+```
+
+Then launch `amethyst-mod-manager` (GUI) or `amethyst-mod-manager-cli`.
+
+For distro packagers: the usual `meson setup builddir --prefix=/usr` and `DESTDIR=pkg meson install -C builddir` work as expected, and `meson test -C builddir` validates the AppStream metainfo.
+
+### Optional: LOOT plugin sorting
+
+Plugin sorting uses the [libloot](https://github.com/loot/libloot) Python module. The app runs fine without it — sorting is just disabled. To build it you need Rust (`cargo`) and a C toolchain:
+
+```bash
+git clone --branch 0.29.6 https://github.com/loot/libloot.git
+cd libloot/python
+pip install maturin
+maturin build --release
+pip install ../target/wheels/libloot-*.whl
+```
+
 ## Something wrong or missing?
 
 - Bugs and game requests: [open an issue](https://github.com/ChrisDKN/Amethyst-Mod-Manager/issues). Include as much detail as you can - for game requests, describe how modding works for that game.
