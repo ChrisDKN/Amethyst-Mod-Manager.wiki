@@ -28,6 +28,7 @@
 
 **Reference**
 - [Keybinds](9.1-Keybinds)
+- [Launch Options](9.3-Launch-options)
 - [Known Issues](9.2-Known-Issues)
 
 ---
