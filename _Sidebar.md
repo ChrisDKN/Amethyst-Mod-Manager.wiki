@@ -16,6 +16,7 @@
 **Load order and conflicts**
 - [Understanding Conflicts](3.1-Understanding-Conflicts)
 - [Using Separators](4.-Using-Separators)
+- [Profile Groups](Profile-Groups)
 - [Root folder building](4.1-Root-folder-building)
 
 **Deploying and playing**
