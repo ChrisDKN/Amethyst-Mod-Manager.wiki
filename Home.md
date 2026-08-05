@@ -68,6 +68,7 @@
 |---|---|
 | [Using external applications](6.-Using-external-applications) | The wizard menu: Pandora, BodySlide, PGPatcher, TTW and friends. |
 | [Adding a custom game](7.-Adding-a-custom-game.) | Every option in the custom game editor, with worked examples. |
+| [The nif viewer](6.1-The-Nif-viewer) | Using the nif viewer to preview mesh files |
 | [Exporting a profile](8.-Exporting-a-profile) | Export a profile as a file others can import, or as a short share code. |
 
 ### Reference
