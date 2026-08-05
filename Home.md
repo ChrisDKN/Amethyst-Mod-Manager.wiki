@@ -53,6 +53,7 @@
 |---|---|
 | [Understanding Conflicts](3.1-Understanding-Conflicts) | Loose file vs BSA/BA2 conflicts, what each flag means, the Show Conflicts window. |
 | [Using Separators](4.-Using-Separators) | Grouping the modlist, separator locks, custom deployment paths. |
+| [Profile Groups](Profile-Groups) | How to group profile together |
 | [Root folder building](4.1-Root-folder-building) | Getting files into the game's root folder instead of the mod folder. |
 
 ### Deploying and playing
