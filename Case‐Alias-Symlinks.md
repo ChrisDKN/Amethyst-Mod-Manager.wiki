@@ -21,6 +21,8 @@ This is done to **decrease** loading times. Which sounds very counter Intuitive.
 
 This is neither an issue with Skyrim or Proton/Wine. Skyrim was designed for an NTFS filesystem where this issue doesn't exist. Wine is doing its job correctly. The issue is modded Skyrim can have hundreds of thousands of loose files and makes wine do its thing far too much
 
+---
+
 ### Why this fix helps
 
 - For each relevant directory, create symlinks named with the other casings, pointing at the real folder:
@@ -28,12 +30,7 @@ This is neither an issue with Skyrim or Proton/Wine. Skyrim was designed for an 
 - `textures` > `Textures`, `TEXTURES` > `Textures`, and so on for every subfolder of Data
 - Now every casing the engine asks for exists on disk as a real path, so Wine's exact-case fast path hits on the first try, one `stat()`, no directory scan.
 
-### TLDR
-
-- Skyrim asks for a file in the TEXTURES folder
-- That folder doesn't exist because it's called Textures
-- Wine does a full directory scan and looks for Textures to give to the game
-- This repeats for every single file, Every time there is a case mismatch wine has to do a full directory scan
+---
 
 ### Benchmarks
 
@@ -60,6 +57,64 @@ Most of the time here (about 10-15 seconds) is steam taking its sweet time to la
 - Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~4:45 Average
 
 The Cached Recursive Directory Walk mod on its own is fine but the case alias fix is needed to fix the long initial load times. CRDW does not fully take affect until it has created a cache. This plugin only masks the issue caused by Wine after the cache is built but does not remove it like the case alias fix does
+
+---
+
+### The data that shows this issue
+
+The following data was done with my own modlist. We trace the Syscalls made by SkyrimSE.exe
+
+| Metric | Fix OFF | Fix ON | Change |
+|---|---|---|---|
+| **Directory entries read** | **129.0M** | **4.64M** | **−96.4%** |
+| `getdents64` (directory reads) | 656,785 | 97,503 | −85.2% |
+| `newfstatat` (file lookups) | 3,455,882 | 349,430 | −89.9% |
+| `openat` | 1,082,384 | 119,842 | −88.9% |
+| Failed (ENOENT) lookups | 756,311 | 65,319 | −91.4% |
+| Total syscalls captured | 5.19M | 0.57M | −89.1% |
+| Raw trace size | 1,506 MB | 166 MB | −89.0% |
+
+---
+
+Where the scanning went
+
+| Directory | Fix OFF (scans / entries) | Fix ON (scans / entries) |
+|---|---|---|
+| `Data` | 324,227 / 119.9M | 7,986 / 2.05M |
+| game root | 261,685 / 6.9M | 30,314 / 0.45M |
+| `Data/SKSE/Plugins` | 4,958 / 0.98M | 4,958 / 0.98M |
+| distinct directories scanned | 7,179 | 4,749 |
+
+With the fix off, **two directories accounted for 98% of all directory
+reading**, and `Data` alone was re-read **324,227 times in a single launch**.
+
+---
+
+The failed lookups that caused it (fix off)
+
+| Requested | Times | Actually on disk |
+|---|---|---|
+| `data` (root) | 226,149 | `Data` |
+| `Data\data` | 75,112 | *(never exists — engine bug)* |
+| `Data\MESHES` | 52,761 | `Meshes` |
+| `Data\SOUND` | 38,937 | `Sound` |
+| `Data\TEXTURES` | 35,769 | `Textures` |
+| `Data\meshes` | 17,895 | `Meshes` |
+| `Data\GRASS` | 8,069 | `grass` |
+| `Data\SCRIPTS` | 4,672 | `Scripts` |
+
+All of these failed lookups drop to 0 with the fix. It also shows why renaming Meshes to meshes wouldn't help, the game still requests files from MESHES. Not an issue on Windows but on Proton this will still cause failed lookups, so we need to make both cases exist to remove them
+
+---
+
+### TLDR
+
+- Skyrim asks for a file in the TEXTURES folder
+- That folder doesn't exist because it's called Textures
+- Wine does a full directory scan and looks for Textures to give to the game
+- This repeats for every single file, Every time there is a case mismatch wine has to do a full directory scan
+
+---
 
 ### Other info
 
