@@ -43,6 +43,7 @@ Tested on my own modlist of ~500 mods.
 
 - No case alias applied - ~2:45 average
 - Case alias applied - ~1:35 average
+- Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~1:15 Average
 
 Gate to Sovngarde
 
