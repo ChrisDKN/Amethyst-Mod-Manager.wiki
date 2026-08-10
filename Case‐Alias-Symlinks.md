@@ -37,10 +37,17 @@ This is neither an issue with Skyrim or Proton/Wine. Skyrim was designed for an 
 
 ### Benchmarks
 
-Tested on my own modlist of ~500 mods. The test was from pressing play in Steam to the Continue button in the game being clickable
+The test was from pressing play in Steam to the Continue button in the game being clickable. Your hardware will affect this too
+
+Tested on my own modlist of ~500 mods. 
 
 - No case alias applied - ~2:45 average
 - Case alias applied - ~1:35 average
+
+Gate to Sovngarde
+
+- No case alias applied - ~18 Minute average
+- Case alias applied - ~5 Minute average
 
 ### Other info
 
