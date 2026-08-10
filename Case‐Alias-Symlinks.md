@@ -38,7 +38,7 @@ This is done to **decrease** loading times. Which sounds very counter Intuitive.
 Tested on my own modlist of ~500 mods. The test was from pressing play in Steam to the Continue button in the game being clickable
 
 - No case alias applied - ~2:45 average
-- Case alias applied - ~1:40 average
+- Case alias applied - ~1:35 average
 
 ### Other info
 
