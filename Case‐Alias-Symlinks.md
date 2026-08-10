@@ -19,6 +19,8 @@ This is done to **decrease** loading times. Which sounds very counter Intuitive.
 - The engine also repeatedly asks for Data\Data, a folder that never exists and proving a name is absent costs a full directory scan too
 - On Windows this costs nothing, NTFS keeps a case-insensitive index, so every one of these resolves instantly. The engine has no reason not to be sloppy about casing, and never has been
 
+This is neither an issue with Skyrim or Proton/Wine. Skyrim was designed for an NTFS filesystem where this issue doesn't exist. Wine is doing its job correctly. The issue is modded Skyrim can have hundreds of thousands of loose files and makes wine do its thing far too much
+
 ### Why this fix helps
 
 - For each relevant directory, create symlinks named with the other casings, pointing at the real folder:
