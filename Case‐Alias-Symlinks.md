@@ -49,6 +49,7 @@ Gate to Sovngarde
 
 - No case alias applied - ~18 Minute average
 - Case alias applied - ~5 Minute average
+- Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~4:45 Average
 
 ### Other info
 
