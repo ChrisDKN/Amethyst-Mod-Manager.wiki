@@ -26,6 +26,13 @@ This is done to **decrease** loading times. Which sounds very counter Intuitive.
 - `textures` > `Textures`, `TEXTURES` > `Textures`, and so on for every subfolder of Data
 - Now every casing the engine asks for exists on disk as a real path, so Wine's exact-case fast path hits on the first try, one `stat()`, no directory scan.
 
+### TLDR
+
+- Skyrim asks for a file in the TEXTURES folder
+- That folder doesn't exist because it's called Textures
+- Wine does a full directory scan and looks for Textures to give to the game
+- This repeats for every single file, Every time there is a case mismatch wine has to do a full directory scan
+
 ### Benchmarks
 
 Tested on my own modlist of ~500 mods. The test was from pressing play in Steam to the Continue button in the game being clickable
