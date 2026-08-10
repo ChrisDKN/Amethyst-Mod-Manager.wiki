@@ -1,0 +1,39 @@
+## Case-Alias Symlinks
+
+**This feature is not yet in stable** 
+
+When deploying a Bethesda game you may notice that there are multiple Data folders and multiple copies of the same folder in the Data folder
+
+<img width="155" height="162" alt="image" src="https://github.com/user-attachments/assets/4ccabbb1-68fd-4999-84b0-7cdba7934111" />
+
+This is done to **decrease** loading times. Which sounds very counter Intuitive. But we need to understand how a game like Skyrim interacts with Proton and why it's such an issue in this game
+
+### Why is Skyrim slow to load under proton?
+
+- Windows filesystems are case-insensitive; Linux filesystems are case-sensitive. Wine bridges that gap in software.
+- When a game asks for a file, Wine first tries an exact-case `stat()` - fast, one syscall. If the casing doesn't match what's on disk, Wine falls back to listing the entire directory and comparing every entry case-insensitively.
+- The Creation Engine constantly asks for paths in casings that don't match the disk:
+- INI reads use lowercase data\<PluginName>.ini, while the folder on disk is Data.
+- Texture/terrain-LOD loads use uppercase Data\TEXTURES\..., while the folder on disk is usually never all uppercase.
+- Mesh (NIF) files embed asset paths that are ~99% all-lowercase.
+- The engine also repeatedly asks for Data\Data, a folder that never exists and proving a name is absent costs a full directory scan too
+- On Windows this costs nothing, NTFS keeps a case-insensitive index, so every one of these resolves instantly. The engine has no reason not to be sloppy about casing, and never has been
+
+### Why this fix helps
+
+- For each relevant directory, create symlinks named with the other casings, pointing at the real folder:
+- `data` > `Data` and `DATA` > `Data` in the game root
+- `textures` > `Textures`, `TEXTURES` > `Textures`, and so on for every subfolder of Data
+- Now every casing the engine asks for exists on disk as a real path, so Wine's exact-case fast path hits on the first try, one `stat()`, no directory scan.
+
+### Benchmarks
+
+Tested on my own modlist of ~500 mods. The test was from pressing play in Steam to the Continue button in the game being clickable
+
+- No case alias applied - ~2:45 average
+- Case alias applied - ~1:40 average
+
+### Other info
+
+- This feature can be turned off in the quick configure menu
+- Most Bethesda games can use this feature, Other games don't need it
