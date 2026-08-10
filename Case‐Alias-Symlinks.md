@@ -51,6 +51,8 @@ Gate to Sovngarde
 - Case alias applied - ~5 Minute average
 - Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~4:45 Average
 
+The Cached Recursive Directory Walk mod on it's own is fine but the case alias fix is needed to fix the long initial load times. CRDW does not fully take affect until it has created a cache. This plugin only masks the issue caused by Wine but does not remove it like the case alias fix does
+
 ### Other info
 
 - This feature can be turned off in the quick configure menu
