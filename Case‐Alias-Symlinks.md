@@ -39,21 +39,29 @@ This is neither an issue with Skyrim or Proton/Wine. Skyrim was designed for an 
 
 The test was from pressing play in Steam to the Continue button in the game being clickable. Your hardware will affect this too
 
-Tested on my own modlist of ~500 mods. 
+**Vanilla game (Only SKSE installed)**
+
+- No case alias applied - ~31 seconds
+- Case alias applied - ~31 seconds
+- Launching SKSE Directly (No launch Via steam) - ~20 Seconds
+
+Most of the time here (about 10-15 seconds) is steam taking its sweet time to launch the exe. The reason there is no difference is because vanilla only loads from BSA files which are not affected by this fix.
+
+**Tested on my own modlist of ~500 mods**. 
 
 - No case alias applied - ~2:45 average
 - Case alias applied - ~1:35 average
 - Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~1:15 Average
 
-Gate to Sovngarde
+**Gate to Sovngarde**
 
 - No case alias applied - ~18 Minute average
 - Case alias applied - ~5 Minute average
 - Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~4:45 Average
 
-The Cached Recursive Directory Walk mod on it's own is fine but the case alias fix is needed to fix the long initial load times. CRDW does not fully take affect until it has created a cache. This plugin only masks the issue caused by Wine but does not remove it like the case alias fix does
+The Cached Recursive Directory Walk mod on its own is fine but the case alias fix is needed to fix the long initial load times. CRDW does not fully take affect until it has created a cache. This plugin only masks the issue caused by Wine after the cache is built but does not remove it like the case alias fix does
 
 ### Other info
 
 - This feature can be turned off in the quick configure menu
-- Most Bethesda games can use this feature, Other games don't need it
+- Most Bethesda games can use this feature but Skyrim probably benefits the most. Other games don't need this
