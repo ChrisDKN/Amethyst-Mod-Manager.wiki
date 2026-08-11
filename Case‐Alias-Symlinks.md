@@ -34,7 +34,7 @@ This is neither an issue with Skyrim or Proton/Wine. Skyrim was designed for an 
 
 ### Benchmarks
 
-The test was from pressing play in Steam to the Continue button in the game being clickable. Your hardware will affect this too
+The test was from pressing play in Steam to the Continue button in the game being clickable. Deploy mod was set to hardlink. Your hardware can affect loading times, so yours may be even better
 
 **Vanilla game (Only SKSE installed)**
 
@@ -46,9 +46,12 @@ Most of the time here (about 10-15 seconds) is steam taking its sweet time to la
 
 **Tested on my own modlist of ~500 mods**. 
 
+- Launch from Mo2 - ~5:15 average
 - No case alias applied - ~2:45 average
 - Case alias applied - ~1:35 average
 - Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~1:15 Average
+
+About 4 minutes removed from the worst case scenario (launching in Mo2) and best case scenario
 
 **Gate to Sovngarde**
 
