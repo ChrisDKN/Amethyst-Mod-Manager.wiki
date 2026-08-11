@@ -51,7 +51,7 @@ Most of the time here (about 10-15 seconds) is steam taking its sweet time to la
 - Case alias applied - ~1:35 average
 - Case alias and [CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/186434) ~1:15 Average
 
-About 4 minutes removed from the worst case scenario (launching in Mo2) and best case scenario
+About 4 minutes removed from the worst case scenario (launching in Mo2 on Linux) and best case scenario
 
 **Gate to Sovngarde**
 
