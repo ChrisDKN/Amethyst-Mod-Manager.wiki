@@ -61,6 +61,7 @@
 | Page | What's in it |
 |---|---|
 | [Deploy and Restore](5.-Deploy-and-Restore) | What deploy and restore actually do, best practices, runtime generated files, script extenders. |
+| [Case Alias Symlinks (Faster Loading)](Case-Alias-Symlinks) | Explains how Bethesda games can be made to load faster under Proton |
 | [CLI Mode](9.-CLI-Mode) | Deploy and restore from a terminal or a Steam shortcut - handy for Gaming Mode. |
 
 ### Tools and advanced
