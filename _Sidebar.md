@@ -21,6 +21,7 @@
 
 **Deploying and playing**
 - [Deploy and Restore](5.-Deploy-and-Restore)
+- [Case Alias Symlinks (Faster Loading)](Case‐Alias-Symlinks)
 - [CLI Mode](9.-CLI-Mode)
 
 **Tools and advanced**
