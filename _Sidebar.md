@@ -9,6 +9,7 @@
 - [Mod Files Tab](3.01-Mod-Files-Tab)
 - [Updating a Mod](3.3-Updating-a-Mod)
 - [Installing a collection](3.4-Installing-a-collection)
+- [Creating and uploading a collection](Creating-a-Nexus-Collection)
 - [Installing VNV and TTW](3.5-Installing-Viva-New-Vegas-and-Tale-of-Two-Wastelands)
 - [Mods not working](3.6-Mods-not-working)
 - [Profile Specific Saves](3.2-Profile-Specfic-Saves)
