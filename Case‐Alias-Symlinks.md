@@ -1,7 +1,5 @@
 ## Case-Alias Symlinks
 
-**This feature is not yet in stable** 
-
 When deploying a Bethesda game you may notice that there are multiple Data folders and multiple copies of the same folder in the Data folder
 
 <img width="155" height="162" alt="image" src="https://github.com/user-attachments/assets/4ccabbb1-68fd-4999-84b0-7cdba7934111" />
