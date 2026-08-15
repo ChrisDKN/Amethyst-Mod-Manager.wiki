@@ -4,7 +4,7 @@
 
 As an extension of the Nif viewer. There is an Npc viewer that shows a full 3D approximation of what npcs will look like in game.
 
-This could be used to see if you like the look of an npc retexture/replace before loading them in game.
+This could be used to see if you like the look of an npc retexture/replacer before loading them in game.
 
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/8b4c3d9c-784f-4eeb-b245-0642e2dd6add" />
 
