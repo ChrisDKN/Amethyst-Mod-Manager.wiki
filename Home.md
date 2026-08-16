@@ -44,7 +44,6 @@
 | [Updating a Mod](3.3-Updating-a-Mod) | Update checks, the version picker, and Quick Update. |
 | [Installing a collection](3.4-Installing-a-collection) | Nexus collections for premium and free users, updating, and recovering from a crash mid-install. |
 | [Creating and uploading a collection](Creating-a-Nexus-Collection) | Creating and uploading Nexus collections |
-| [Installing VNV and TTW](3.5-Installing-Viva-New-Vegas-and-Tale-of-Two-Wastelands) | Guide to installing VNV or TTW using the in app wizard |
 | [Mods not working](3.6-Mods-not-working) | Pointers on how to diagnose problematic mods |
 | [Profile Specific Saves](3.2-Profile-Specfic-Saves) | Keeping saves per profile - the Bethesda option and the custom path option. |
 
@@ -64,6 +63,12 @@
 | [Deploy and Restore](5.-Deploy-and-Restore) | What deploy and restore actually do, best practices, runtime generated files, script extenders. |
 | [Case Alias Symlinks (Faster Loading)](Case-Alias-Symlinks) | Explains how Bethesda games can be made to load faster under Proton |
 | [CLI Mode](9.-CLI-Mode) | Deploy and restore from a terminal or a Steam shortcut - handy for Gaming Mode. |
+
+### Guides
+
+| Page | What's in it |
+|---|---|
+| [Installing VNV and TTW](3.5-Installing-Viva-New-Vegas-and-Tale-of-Two-Wastelands) | Guide to installing VNV or TTW using the in app wizard |
 
 ### Tools and advanced
 
