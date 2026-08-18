@@ -78,3 +78,14 @@ Note if a mod has a modid and fileid, it cannot be bundled
 - Exclude plugin rules - Does not write plugin rules to the manifest
 - Include Profile ini files - Exports profile specfic ini files 
 - Upload Revision - Exports and uploads the collection to Nexus
+
+## Additional Features
+
+When exporting a collection via Amethyst it will create an Amethyst folder within the manifest. This saves the profile state and load orders
+
+<img width="191" height="268" alt="image" src="https://github.com/user-attachments/assets/3d733a82-1362-430b-90c6-c8c89dc4b207" />
+
+This means a collection exported by Amethyst and downloaded via Amethyst will keep all their separators, notes, mod files tabs tweaks and exact load order.
+
+This will still work on Vortex as vortex will simply ignore this folder.
+
