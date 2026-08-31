@@ -146,7 +146,7 @@
 
 Amethyst uses the [Meson](https://mesonbuild.com/) build system.
 
-**Build requirements:** `git`, `meson`, `ninja`, Python 3
+**Build requirements:** `git`, `meson`, `ninja`, Python 3.12 or newer, a Rust toolchain (`cargo`), and a C toolchain (`cc`, usually GCC or Clang)
 
 **Runtime requirements** (install via your distro or pip): `PySide6`, `requests`, `py7zr`, `Pillow`, `lz4`, `zstandard`, `websocket-client`, `keyring`, `msgpack`, `bsdiff4`
 
@@ -155,17 +155,22 @@ A native 7-Zip binary (`7zz`/`7z`) on your PATH is strongly recommended, extract
 ```bash
 git clone https://github.com/ChrisDKN/Amethyst-Mod-Manager.git
 cd Amethyst-Mod-Manager
+native/amethyst_filegraph/build.sh
 meson setup builddir
 meson install -C builddir
 ```
 
+The filegraph extension is required for both source runs and installed packages. The build script compiles the locked Rust crate in release mode and writes `src/amethyst_filegraph.abi3.so`, which Meson then installs with the Python sources. Rerun it after updating anything under `native/amethyst_filegraph/`.
+
+If the host does not provide `cc`, the script can use the KDE 6.9 Flatpak SDK (`org.kde.Sdk//6.9`) when it is installed and Cargo is managed by `rustup`.
+
 Then launch `amethyst-mod-manager` (GUI) or `amethyst-mod-manager-cli`.
 
-For distro packagers: the usual `meson setup builddir --prefix=/usr` and `DESTDIR=pkg meson install -C builddir` work as expected, and `meson test -C builddir` validates the AppStream metainfo.
+For distro packagers: build the filegraph extension for the target architecture first. The usual `meson setup builddir --prefix=/usr` and `DESTDIR=pkg meson install -C builddir` then work as expected, and `meson test -C builddir` validates the AppStream metainfo.
 
 ### Optional: LOOT plugin sorting
 
-Plugin sorting uses the [libloot](https://github.com/loot/libloot) Python module. The app runs fine without itm sorting is just disabled. To build it you need Rust (`cargo`) and a C toolchain:
+Plugin sorting uses the [libloot](https://github.com/loot/libloot) Python module. The app runs fine without it; plugin sorting is just disabled. To build it you need Rust (`cargo`) and a C toolchain:
 
 ```bash
 git clone --branch 0.29.6 https://github.com/loot/libloot.git
