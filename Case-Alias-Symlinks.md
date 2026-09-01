@@ -32,7 +32,7 @@ This is neither an issue with Skyrim or Proton/Wine. Skyrim was designed for an 
 
 ### Benchmarks
 
-The test was from pressing play in Steam to the Continue button in the game being clickable. Deploy mod was set to hardlink. Your hardware can affect loading times, so yours may be even better
+The test was from pressing play in Steam to the Continue button in the game being clickable. Deploy mode was set to hardlink but the benefits for symlinked and VFS mode are exactly the same. Your hardware can affect loading times, so yours may be even better
 
 **Vanilla game (Only SKSE installed)**
 
