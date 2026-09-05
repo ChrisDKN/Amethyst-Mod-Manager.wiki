@@ -46,6 +46,7 @@
 | [Creating and uploading a collection](Creating-a-Nexus-Collection) | Creating and uploading Nexus collections |
 | [Mods not working](3.6-Mods-not-working) | Pointers on how to diagnose problematic mods |
 | [Profile Specific Saves](3.2-Profile-Specfic-Saves) | Keeping saves per profile - the Bethesda option and the custom path option. |
+| [Grouping Mods](Grouping-Mods | Using the mod grouping feature |
 
 ### Load order and conflicts
 
