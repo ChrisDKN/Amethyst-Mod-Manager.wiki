@@ -12,6 +12,7 @@
 - [Creating and uploading a collection](Creating-a-Nexus-Collection)
 - [Mods not working](3.6-Mods-not-working)
 - [Profile Specific Saves](3.2-Profile-Specfic-Saves)
+- [Grouping Mods](Grouping-Mods)
 
 **Load order and conflicts**
 - [Understanding Conflicts](3.1-Understanding-Conflicts)
