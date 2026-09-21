@@ -112,7 +112,7 @@ All of these failed lookups drop to 0 with the fix. It also shows why renaming M
 
 - Skyrim asks for a file in the TEXTURES folder
 - That folder doesn't exist because it's called Textures
-- Wine does a full directory scan and looks for Textures to give to the game
+- Wine/Proton does a full directory scan and looks for the file Skyrim is asking for
 - This repeats for every single file, Every time there is a case mismatch wine has to do a full directory scan
 - This full directory scan is fast but not free, The time it takes adds up and really hurts with a large modlist
 
