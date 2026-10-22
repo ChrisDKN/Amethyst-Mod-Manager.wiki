@@ -14,6 +14,8 @@
 - [Profile Specific Saves](3.2-Profile-Specfic-Saves)
 - [Grouping Mods](Grouping-Mods)
 
+**Profiles**
+
 **Load order and conflicts**
 - [Understanding Conflicts](3.1-Understanding-Conflicts)
 - [Using Separators](4.-Using-Separators)
