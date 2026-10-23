@@ -15,6 +15,7 @@
 - [Grouping Mods](Grouping-Mods)
 
 **Profiles**
+- [Creating a Profile](Creating-a-Profile)
 
 **Load order and conflicts**
 - [Understanding Conflicts](3.1-Understanding-Conflicts)
