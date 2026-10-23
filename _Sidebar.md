@@ -16,6 +16,7 @@
 
 **Profiles**
 - [Creating a Profile](Creating-a-Profile)
+- [Exporting a profile](8.-Exporting-a-profile)
 
 **Load order and conflicts**
 - [Understanding Conflicts](3.1-Understanding-Conflicts)
@@ -35,7 +36,6 @@
 - [Using external applications](6.-Using-external-applications)
 - [Adding a custom game](7.-Adding-a-custom-game.)
 - [The nif viewer](6.1-The-Nif-viewer)
-- [Exporting a profile](8.-Exporting-a-profile)
 
 **Reference**
 - [Keybinds](9.1-Keybinds)
