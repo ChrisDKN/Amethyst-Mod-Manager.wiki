@@ -1,5 +1,7 @@
 ## Manager Plugins
 
+**Work in progress**
+
 The manager has the ability to load custom plugins that can add new features to the manager. Plugins are added to the `~/.config/AmethystModManager/Plugins` folder
 
 There is a plugins button at the top right by the settings and notification buttons. This is where plugins that open their own interfaces can be accessed.
