@@ -8,8 +8,7 @@
 - [Installing a mod](3.-Installing-a-mod)
 - [Mod Files Tab](3.01-Mod-Files-Tab)
 - [Updating a Mod](3.3-Updating-a-Mod)
-- [Installing a collection](3.4-Installing-a-collection)
-- [Creating and uploading a collection](Creating-a-Nexus-Collection)
+
 - [Mods not working](3.6-Mods-not-working)
 - [Profile Specific Saves](3.2-Profile-Specfic-Saves)
 - [Grouping Mods](Grouping-Mods)
@@ -28,6 +27,10 @@
 - [Deploy and Restore](5.-Deploy-and-Restore)
 - [Case Alias Symlinks (Faster Loading)](Case-Alias-Symlinks)
 - [CLI Mode](9.-CLI-Mode)
+
+**Collections**
+- [Installing a collection](3.4-Installing-a-collection)
+- [Creating and uploading a collection](Creating-a-Nexus-Collection)
 
 **Guides**
 - [Installing VNV and TTW](3.5-Installing-Viva-New-Vegas-and-Tale-of-Two-Wastelands)
