@@ -8,7 +8,7 @@
 - [Installing a mod](3.-Installing-a-mod)
 - [Mod Files Tab](3.01-Mod-Files-Tab)
 - [Updating a Mod](3.3-Updating-a-Mod)
-
+- [Overwrite folders](Overwrite-Folders)
 - [Mods not working](3.6-Mods-not-working)
 - [Profile Specific Saves](3.2-Profile-Specfic-Saves)
 - [Grouping Mods](Grouping-Mods)
