@@ -8,6 +8,8 @@ The manager has 2 types of "overwrite" folders.
 
 - Root_folder - This works the same as overwrite but for files within the game folder but outside the deploy location. For example in Skyrim any file generated in the game folder but not in the data folder will end up here. Some games can send logs and config to the root folder but the mods deploy to a different location, this saves those files too and keeps the game folder clean
 
+Both columns also show a number that shows how many files are in each.
+
 ### Overwrite log
 
 There is a right click option on each of the overwrite rows called log. This will show what has entered those folders and when they were added
