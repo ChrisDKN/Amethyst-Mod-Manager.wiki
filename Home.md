@@ -148,40 +148,47 @@
 
 ## Building from source
 
-Amethyst uses the [Meson](https://mesonbuild.com/) build system.
+You’ll need Git, CPython 3.12 or newer with `venv` and `pip`, Rust and Cargo 1.88 or newer, and a C toolchain that provides `cc`. The commands below install [Meson](https://mesonbuild.com/), Ninja, and Amethyst’s Python dependencies into a virtual environment.
 
-**Build requirements:** `git`, `meson`, `ninja`, Python 3.12 or newer, a Rust toolchain (`cargo`), and a C toolchain (`cc`, usually GCC or Clang)
-
-**Runtime requirements** (install via your distro or pip): `PySide6`, `requests`, `py7zr`, `Pillow`, `lz4`, `zstandard`, `websocket-client`, `keyring`, `msgpack`, `bsdiff4`
-
-A native 7-Zip binary (`7zz`/`7z`) on your PATH is strongly recommended, extraction is much faster than the `py7zr` fallback.
+A native 7-Zip binary (`7zz` or `7z`) on your `PATH` is strongly recommended for faster extraction and wider archive compatibility.
 
 ```bash
 git clone https://github.com/ChrisDKN/Amethyst-Mod-Manager.git
 cd Amethyst-Mod-Manager
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install meson ninja -r src/requirements.txt
+
 native/amethyst_filegraph/build.sh
-meson setup builddir
+meson setup builddir --prefix="$VIRTUAL_ENV" -Dpython.install_env=venv
 meson install -C builddir
 ```
 
-The filegraph extension is required for both source runs and installed packages. The build script compiles the locked Rust crate in release mode and writes `src/amethyst_filegraph.abi3.so`, which Meson then installs with the Python sources. Rerun it after updating anything under `native/amethyst_filegraph/`.
+Run `amethyst-mod-manager` for the GUI or `amethyst-mod-manager-cli --help` for the CLI from the activated environment. To run directly from the checkout after building Filegraph, use `python src/run_qt.py` or `python src/cli.py --help`.
 
-If the host does not provide `cc`, the script can use the KDE 6.9 Flatpak SDK (`org.kde.Sdk//6.9`) when it is installed and Cargo is managed by `rustup`.
+Filegraph is required for source runs and installed packages. The build script compiles the locked Rust crate in release mode and writes `src/amethyst_filegraph.abi3.so`. Rerun it after updating `native/amethyst_filegraph/`.
 
-Then launch `amethyst-mod-manager` (GUI) or `amethyst-mod-manager-cli`.
+If the host has no `cc`, the Filegraph build script can use the KDE 6.11 Flatpak SDK (`org.kde.Sdk//6.11`) when it is installed and Cargo is managed by `rustup`.
 
-For distro packagers: build the filegraph extension for the target architecture first. The usual `meson setup builddir --prefix=/usr` and `DESTDIR=pkg meson install -C builddir` then work as expected, and `meson test -C builddir` validates the AppStream metainfo.
+### Distro packaging
 
-### Optional: LOOT plugin sorting
-
-Plugin sorting uses the [libloot](https://github.com/loot/libloot) Python module. The app runs fine without it; plugin sorting is just disabled. To build it you need Rust (`cargo`) and a C toolchain:
+Build Filegraph for the target system first, then run Meson with the distro’s Python outside the virtual environment.
 
 ```bash
-git clone --branch 0.29.6 https://github.com/loot/libloot.git
-cd libloot/python
-pip install maturin
-maturin build --release
-pip install ../target/wheels/libloot-*.whl
+meson setup builddir-pkg --prefix=/usr
+DESTDIR="$PWD/pkg" meson install -C builddir-pkg
+```
+
+If `appstreamcli` is installed when Meson configures the build, run `meson test -C builddir-pkg` to validate the AppStream metainfo.
+
+### Optional LOOT plugin sorting
+
+Plugin sorting requires the `loot` Python module from [libloot](https://github.com/loot/libloot). To build it, use Rust and Cargo 1.89 or newer and a C toolchain that provides `cc`. Run these commands from the Amethyst checkout with the same virtual environment active.
+
+```bash
+git clone --branch 0.29.8 --depth 1 https://github.com/loot/libloot.git
+python -m pip install 'maturin>=1.8,<2'
+(cd libloot/python && maturin develop --release --locked)
 ```
 
 ## Something wrong or missing?
