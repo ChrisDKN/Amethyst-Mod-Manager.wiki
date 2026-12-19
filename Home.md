@@ -97,20 +97,25 @@
   <th>Game</th><th>Notes</th>
   <th>Game</th><th>Notes</th>
 </tr>
-<tr><td>7 Days to Die</td><td></td><td>Mount &amp; Blade II: Bannerlord</td><td></td></tr>
-<tr><td>Abiotic Factor</td><td></td><td>My Summer Car</td><td></td></tr>
-<tr><td>Baldur's Gate 3</td><td></td><td>NieR: Automata</td><td></td></tr>
-<tr><td>Blade and Sorcery</td><td></td><td>No Man's Sky</td><td></td></tr>
-<tr><td>Bloons TD6</td><td></td><td>Oblivion</td><td></td></tr>
-<tr><td>Clair Obscur: Expedition 33</td><td></td><td>Oblivion Remastered</td><td></td></tr>
-<tr><td>Crash Bandicoot 4</td><td></td><td>Pacific Drive</td><td></td></tr>
-<tr><td>Cyberpunk 2077</td><td></td><td>Palworld</td><td></td></tr>
-<tr><td>Daggerfall Unity</td><td>Native Linux build</td><td>Payday 2</td><td></td></tr>
-<tr><td>Darktide</td><td></td><td>Peak</td><td></td></tr>
+<tr><td>7 Days to Die</td><td></td><td>NieR: Automata</td><td></td></tr>
+<tr><td>Abiotic Factor</td><td></td><td>Nivalis Nights</td><td></td></tr>
+<tr><td>Balatro</td><td></td><td>No Man's Sky</td><td></td></tr>
+<tr><td>Baldur's Gate 3</td><td></td><td>Oblivion</td><td></td></tr>
+<tr><td>Blade and Sorcery</td><td></td><td>Oblivion Remastered</td><td></td></tr>
+<tr><td>Bloons TD6</td><td></td><td>Outbound</td><td></td></tr>
+<tr><td>Clair Obscur: Expedition 33</td><td></td><td>Pacific Drive</td><td></td></tr>
+<tr><td>Coral Island</td><td></td><td>Palworld</td><td></td></tr>
+<tr><td>Crash Bandicoot 4</td><td></td><td>Pathfinder: Kingmaker</td><td></td></tr>
+<tr><td>Cult of the Lamb</td><td></td><td>Pathfinder: Wrath of the Righteous</td><td></td></tr>
+<tr><td>Cyberpunk 2077</td><td></td><td>Payday 2</td><td></td></tr>
+<tr><td>Daggerfall Unity</td><td>Native Linux build</td><td>Peak</td><td></td></tr>
+<tr><td>Darktide</td><td></td><td>Phantom Blade Zero</td><td></td></tr>
 <tr><td>Devil May Cry 5</td><td></td><td>Planet Zoo</td><td></td></tr>
 <tr><td>Dragon Age Origins</td><td></td><td>Pragmata</td><td></td></tr>
-<tr><td>Dragons Dogma 2</td><td></td><td>Pseudoregalia</td><td></td></tr>
-<tr><td>DragonSword: Awakening</td><td></td><td>R.E.P.O</td><td></td></tr>
+<tr><td>Dragons Dogma 2</td><td></td><td>Prey (2017)</td><td></td></tr>
+<tr><td>DragonSword: Awakening</td><td></td><td>Project Zomboid</td><td></td></tr>
+<tr><td>Dressmaker</td><td></td><td>Pseudoregalia</td><td></td></tr>
+<tr><td>Dynasty Warriors 3: Remastered</td><td></td><td>R.E.P.O</td><td></td></tr>
 <tr><td>Dyson Sphere Program</td><td></td><td>Ready Or Not</td><td></td></tr>
 <tr><td>Elden Ring</td><td></td><td>Red Dead Redemption 2</td><td></td></tr>
 <tr><td>Elden Ring Nightreign</td><td></td><td>Resident Evil</td><td>2, 3, 4, 7, Village, Requiem</td></tr>
@@ -118,33 +123,42 @@
 <tr><td>Fallout 3</td><td>Normal and GOTY</td><td>Risk of Rain 2</td><td></td></tr>
 <tr><td>Fallout 4</td><td>Normal and VR</td><td>RuneScape: Dragonwilds</td><td></td></tr>
 <tr><td>Fallout 76</td><td></td><td>Schedule 1</td><td></td></tr>
-<tr><td>Fallout New California (GOG)</td><td></td><td>Skyrim</td><td>Normal, SE and VR</td></tr>
-<tr><td>Fallout New Vegas</td><td></td><td>Slay The Spire 2</td><td></td></tr>
-<tr><td>FF VII Rebirth</td><td></td><td>Slime Rancher</td><td></td></tr>
-<tr><td>FF VII Remake Intergrade</td><td></td><td>Spyro Reignited Trilogy</td><td></td></tr>
-<tr><td>FF XII: The Zodiac Age</td><td></td><td>Stalker 2</td><td></td></tr>
-<tr><td>Gothic 1 Remake</td><td></td><td>Stardew Valley</td><td></td></tr>
-<tr><td>Green Hell</td><td></td><td>Starfield</td><td></td></tr>
+<tr><td>Fallout New California (GOG)</td><td></td><td>SCUM</td><td></td></tr>
+<tr><td>Fallout New Vegas</td><td></td><td>Skyrim</td><td>Normal, SE and VR</td></tr>
+<tr><td>FF VII Rebirth</td><td></td><td>Slay The Spire 2</td><td></td></tr>
+<tr><td>FF VII Remake Intergrade</td><td></td><td>Slime Rancher</td><td></td></tr>
+<tr><td>FF XII: The Zodiac Age</td><td></td><td>Spyro Reignited Trilogy</td><td></td></tr>
+<tr><td>Final Fantasy: Resonance</td><td></td><td>Stalker 2</td><td></td></tr>
+<tr><td>Gothic 1 Remake</td><td></td><td>Star Wars: Outlaws</td><td></td></tr>
+<tr><td>Graveyard Keeper 2</td><td></td><td>Star Wars: Zero Company</td><td></td></tr>
+<tr><td>Green Hell</td><td></td><td>Stardew Valley</td><td></td></tr>
+<tr><td>Grim Dawn</td><td></td><td>Starfield</td><td></td></tr>
 <tr><td>Grounded</td><td>1 and 2</td><td>StarRupture</td><td></td></tr>
-<tr><td>Halo: Campaign Evolved</td><td></td><td>Stellar Blade</td><td></td></tr>
-<tr><td>Hogwarts Legacy</td><td></td><td>Street Fighter 6</td><td></td></tr>
-<tr><td>Hollow Knight: Silksong</td><td></td><td>Subnautica</td><td></td></tr>
-<tr><td>ICARUS</td><td></td><td>Subnautica 2</td><td></td></tr>
-<tr><td>Infection Free Zone</td><td></td><td>Subnautica: Below Zero</td><td></td></tr>
-<tr><td>Inscryption</td><td></td><td>Supermarket Simulator</td><td></td></tr>
-<tr><td>Jagged Alliance 3</td><td></td><td>SW: Jedi Fallen Order</td><td></td></tr>
-<tr><td>Kingdom Come: Deliverance</td><td>1 and 2</td><td>Tainted Grail: The Fall of Avalon</td><td></td></tr>
-<tr><td>Kingdom Hearts 3</td><td></td><td>TCG Card Shop Simulator</td><td></td></tr>
-<tr><td>Lethal Company</td><td></td><td>The Blood of Dawnwalker</td><td></td></tr>
-<tr><td>Marvel Rivals</td><td></td><td>The First Berserker: Khazan</td><td></td></tr>
-<tr><td>MechWarrior 5: Mercenaries</td><td></td><td>The Last Caretaker</td><td></td></tr>
-<tr><td>Mewgenics</td><td></td><td>The Sims 4</td><td></td></tr>
-<tr><td>Monster Hunter Rise</td><td></td><td>The Witcher 3</td><td></td></tr>
-<tr><td>Monster Hunter Wilds</td><td></td><td>Valheim</td><td></td></tr>
-<tr><td>Monster Hunter World</td><td></td><td>Windrose</td><td></td></tr>
-<tr><td>Morrowind</td><td>Normal and OpenMW</td><td>X4: Foundations</td><td></td></tr>
+<tr><td>Hades</td><td></td><td>Stellar Blade</td><td></td></tr>
+<tr><td>Hades II</td><td></td><td>Street Fighter 6</td><td></td></tr>
+<tr><td>Halo: Campaign Evolved</td><td></td><td>Subnautica</td><td></td></tr>
+<tr><td>Hogwarts Legacy</td><td></td><td>Subnautica 2</td><td></td></tr>
+<tr><td>Hollow Knight: Silksong</td><td></td><td>Subnautica: Below Zero</td><td></td></tr>
+<tr><td>ICARUS</td><td></td><td>Supermarket Simulator</td><td></td></tr>
+<tr><td>Infection Free Zone</td><td></td><td>SW: Jedi Fallen Order</td><td></td></tr>
+<tr><td>Inscryption</td><td></td><td>Tainted Grail: The Fall of Avalon</td><td></td></tr>
+<tr><td>Jagged Alliance 3</td><td></td><td>TCG Card Shop Simulator</td><td></td></tr>
+<tr><td>Kingdom Come: Deliverance</td><td>1 and 2</td><td>The Blood of Dawnwalker</td><td></td></tr>
+<tr><td>Kingdom Hearts 3</td><td></td><td>The First Berserker: Khazan</td><td></td></tr>
+<tr><td>Knights of the Old Republic</td><td></td><td>The Last Caretaker</td><td></td></tr>
+<tr><td>Knights of the Old Republic II</td><td></td><td>The Sims 3</td><td></td></tr>
+<tr><td>Lethal Company</td><td></td><td>The Sims 4</td><td></td></tr>
+<tr><td>Marvel Rivals</td><td></td><td>The Witcher</td><td></td></tr>
+<tr><td>MechWarrior 5: Mercenaries</td><td></td><td>The Witcher 3</td><td></td></tr>
+<tr><td>Melvor Idle 2</td><td></td><td>Ultrakill</td><td></td></tr>
+<tr><td>Mewgenics</td><td></td><td>V Rising</td><td></td></tr>
+<tr><td>Monster Hunter Rise</td><td></td><td>Valheim</td><td></td></tr>
+<tr><td>Monster Hunter Wilds</td><td></td><td>Voices Of The Void</td><td></td></tr>
+<tr><td>Monster Hunter World</td><td></td><td>Warhammer 40,000: Rogue Trader</td><td></td></tr>
+<tr><td>Morrowind</td><td>Normal and OpenMW</td><td>Windrose</td><td></td></tr>
+<tr><td>Mount &amp; Blade II: Bannerlord</td><td></td><td>X4: Foundations</td><td></td></tr>
+<tr><td>My Summer Car</td><td></td><td></td><td></td></tr>
 </table>
-
 
 ## Building from source
 
